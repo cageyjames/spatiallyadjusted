@@ -1,0 +1,1208 @@
+<!doctype html>
+<html class="scroll-smooth !mt-0 overscroll-none" lang="en-CA" x-data="{ navOpen: false, modalOpen: false, accountNavOpen: false, selectedNav:0, searchOpen: false, htmlTag:document.querySelector('html') }" @keyup.escape.window="searchOpen=false; selectedNav=0; navOpen=false;" x-on:resize.window="searchOpen=false; selectedNav=0; navOpen=false;">
+  <head>
+    <meta charset="utf-8">
+<script>
+var gform;gform||(document.addEventListener("gform_main_scripts_loaded",function(){gform.scriptsLoaded=!0}),document.addEventListener("gform/theme/scripts_loaded",function(){gform.themeScriptsLoaded=!0}),window.addEventListener("DOMContentLoaded",function(){gform.domLoaded=!0}),gform={domLoaded:!1,scriptsLoaded:!1,themeScriptsLoaded:!1,isFormEditor:()=>"function"==typeof InitializeEditor,callIfLoaded:function(o){return!(!gform.domLoaded||!gform.scriptsLoaded||!gform.themeScriptsLoaded&&!gform.isFormEditor()||(gform.isFormEditor()&&console.warn("The use of gform.initializeOnLoaded() is deprecated in the form editor context and will be removed in Gravity Forms 3.1."),o(),0))},initializeOnLoaded:function(o){gform.callIfLoaded(o)||(document.addEventListener("gform_main_scripts_loaded",()=>{gform.scriptsLoaded=!0,gform.callIfLoaded(o)}),document.addEventListener("gform/theme/scripts_loaded",()=>{gform.themeScriptsLoaded=!0,gform.callIfLoaded(o)}),window.addEventListener("DOMContentLoaded",()=>{gform.domLoaded=!0,gform.callIfLoaded(o)}))},hooks:{action:{},filter:{}},addAction:function(o,r,e,t){gform.addHook("action",o,r,e,t)},addFilter:function(o,r,e,t){gform.addHook("filter",o,r,e,t)},doAction:function(o){gform.doHook("action",o,arguments)},applyFilters:function(o){return gform.doHook("filter",o,arguments)},removeAction:function(o,r){gform.removeHook("action",o,r)},removeFilter:function(o,r,e){gform.removeHook("filter",o,r,e)},addHook:function(o,r,e,t,n){null==gform.hooks[o][r]&&(gform.hooks[o][r]=[]);var d=gform.hooks[o][r];null==n&&(n=r+"_"+d.length),gform.hooks[o][r].push({tag:n,callable:e,priority:t=null==t?10:t})},doHook:function(r,o,e){var t;if(e=Array.prototype.slice.call(e,1),null!=gform.hooks[r][o]&&((o=gform.hooks[r][o]).sort(function(o,r){return o.priority-r.priority}),o.forEach(function(o){"function"!=typeof(t=o.callable)&&(t=window[t]),"action"==r?t.apply(null,e):e[0]=t.apply(null,e)})),"filter"==r)return e[0]},removeHook:function(o,r,t,n){var e;null!=gform.hooks[o][r]&&(e=(e=gform.hooks[o][r]).filter(function(o,r,e){return!!(null!=n&&n!=o.tag||null!=t&&t!=o.priority)}),gform.hooks[o][r]=e)}});
+</script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+              <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v24.9 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>2025 Peak of Data and AI</title>
+	<meta name="description" content="The Peak of Data and AI is the largest in-person gathering of FME users and prospects to date! Over an action-packed three days, industry experts and enthusiasts will share knowledge, build connections, and enhance their FME skillset alongside fellow delegates." />
+	<link rel="canonical" href="https://peakofdataintegration.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="2025 Peak of Data and AI" />
+	<meta property="og:description" content="The Peak of Data and AI is the largest in-person gathering of FME users and prospects to date! Over an action-packed three days, industry experts and enthusiasts will share knowledge, build connections, and enhance their FME skillset alongside fellow delegates." />
+	<meta property="og:url" content="https://peakofdataintegration.com/" />
+	<meta property="og:site_name" content="Peak of Data and AI" />
+	<meta property="article:modified_time" content="2025-03-19T18:28:35+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://peakofdataintegration.com/","url":"https://peakofdataintegration.com/","name":"2025 Peak of Data and AI","isPartOf":{"@id":"https://peakofdataintegration.com/#website"},"datePublished":"2024-05-29T00:04:42+00:00","dateModified":"2025-03-19T18:28:35+00:00","description":"The Peak of Data and AI is the largest in-person gathering of FME users and prospects to date! Over an action-packed three days, industry experts and enthusiasts will share knowledge, build connections, and enhance their FME skillset alongside fellow delegates.","breadcrumb":{"@id":"https://peakofdataintegration.com/#breadcrumb"},"inLanguage":"en-CA","potentialAction":[{"@type":"ReadAction","target":["https://peakofdataintegration.com/"]}]},{"@type":"BreadcrumbList","@id":"https://peakofdataintegration.com/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://peakofdataintegration.com/#website","url":"https://peakofdataintegration.com/","name":"Peak of Data and AI","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://peakofdataintegration.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-CA"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<style id='co-authors-plus-coauthors-style-inline-css'>
+.wp-block-co-authors-plus-coauthors.is-layout-flow [class*=wp-block-co-authors-plus]{display:inline}
+
+</style>
+<style id='co-authors-plus-avatar-style-inline-css'>
+.wp-block-co-authors-plus-avatar :where(img){height:auto;max-width:100%;vertical-align:bottom}.wp-block-co-authors-plus-coauthors.is-layout-flow .wp-block-co-authors-plus-avatar :where(img){vertical-align:middle}.wp-block-co-authors-plus-avatar:is(.alignleft,.alignright){display:table}.wp-block-co-authors-plus-avatar.aligncenter{display:table;margin-inline:auto}
+
+</style>
+<style id='co-authors-plus-image-style-inline-css'>
+.wp-block-co-authors-plus-image{margin-bottom:0}.wp-block-co-authors-plus-image :where(img){height:auto;max-width:100%;vertical-align:bottom}.wp-block-co-authors-plus-coauthors.is-layout-flow .wp-block-co-authors-plus-image :where(img){vertical-align:middle}.wp-block-co-authors-plus-image:is(.alignfull,.alignwide) :where(img){width:100%}.wp-block-co-authors-plus-image:is(.alignleft,.alignright){display:table}.wp-block-co-authors-plus-image.aligncenter{display:table;margin-inline:auto}
+
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--transparent: transparent;--wp--preset--color--current: currentcolor;--wp--preset--color--bg: var(--text-bg-color);--wp--preset--color--orange-500: #ff9a3d;--wp--preset--color--orange-default: #f55215;--wp--preset--color--brown: #a95828;--wp--preset--color--muted: #949494;--wp--preset--color--confirmation: #009c00;--wp--preset--color--error: #f51515;--wp--preset--color--light: #f4f3ed;--wp--preset--color--medium: #2c2c2b;--wp--preset--color--dark: #0d0d0c;--wp--preset--color--red: #f51515;--wp--preset--color--purple: #9747ff;--wp--preset--color--focus: rgba(151, 71, 255, 0.8);--wp--preset--color--white-25: #efefef;--wp--preset--color--white-50: rgba(235, 234, 230, 0.75);--wp--preset--color--white-100: #f4f3ed;--wp--preset--color--white-300: #ebeae6;--wp--preset--color--white-500: #e2e2df;--wp--preset--color--white-700: #dad9d7;--wp--preset--color--white-default: #fff;--wp--preset--color--blue-400: #4564fc;--wp--preset--color--blue-500: #40e1ff;--wp--preset--color--blue-600: #4265ff;--wp--preset--color--blue-650: #3356fb;--wp--preset--color--blue-700: #002cfa;--wp--preset--color--blue-default: #00d7ff;--wp--preset--color--blue-translucent: rgba(66, 101, 255, .8);--wp--preset--color--green-600: #10c440;--wp--preset--color--green-700: #0a7b28;--wp--preset--color--green-default: #14f550;--wp--preset--color--black-50: #000;--wp--preset--color--black-100: #949494;--wp--preset--color--black-200: #6e6e6e;--wp--preset--color--black-300: #5e5e5e;--wp--preset--color--black-400: #3e3e3d;--wp--preset--color--black-500: #2c2c2b;--wp--preset--color--black-700: #1e1e1c;--wp--preset--color--black-translucent: rgba(44, 44, 43, .8);--wp--preset--color--black-default: #0d0d0c;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--0: 0;--wp--preset--font-size--xs: 13.5px;--wp--preset--font-size--sm: 16px;--wp--preset--font-size--base: 1rem;--wp--preset--font-size--lg: 24px;--wp--preset--font-size--xl: 1.25rem;--wp--preset--font-size--2-xl: 1.5rem;--wp--preset--font-size--3-xl: 1.875rem;--wp--preset--font-size--4-xl: 2.25rem;--wp--preset--font-size--5-xl: 3rem;--wp--preset--font-size--6-xl: 3.75rem;--wp--preset--font-size--7-xl: 4.5rem;--wp--preset--font-size--8-xl: 6rem;--wp--preset--font-size--9-xl: 8rem;--wp--preset--font-size--tiny: 10px;--wp--preset--font-size--md: 18.5px;--wp--preset--font-size--h-1: 96px;--wp--preset--font-size--h-1-m: 60px;--wp--preset--font-size--h-2: 60px;--wp--preset--font-size--h-2-m: 40px;--wp--preset--font-size--h-3: 47px;--wp--preset--font-size--h-3-m: 34px;--wp--preset--font-size--h-4: 34px;--wp--preset--font-size--h-4-m: 24px;--wp--preset--font-size--h-5: 24px;--wp--preset--font-size--h-5-m: 17.5px;--wp--preset--font-size--h-6: 18.5px;--wp--preset--font-size--h-6-m: 16.5px;--wp--preset--font-size--display-jumbo: 200px;--wp--preset--font-size--display-jumbo-m: 96px;--wp--preset--font-size--display-1: 140px;--wp--preset--font-size--display-1-m: 60px;--wp--preset--font-size--display-2: 96px;--wp--preset--font-size--display-2-m: 46px;--wp--preset--font-size--display-3: 64px;--wp--preset--font-size--display-3-m: 38px;--wp--preset--font-size--display-4: 38px;--wp--preset--font-size--display-4-m: 28px;--wp--preset--font-family--heading: "Staff",sans-serif;--wp--preset--font-family--sans: "Staff",sans-serif;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-transparent-color{color: var(--wp--preset--color--transparent) !important;}.has-current-color{color: var(--wp--preset--color--current) !important;}.has-bg-color{color: var(--wp--preset--color--bg) !important;}.has-orange-500-color{color: var(--wp--preset--color--orange-500) !important;}.has-orange-default-color{color: var(--wp--preset--color--orange-default) !important;}.has-brown-color{color: var(--wp--preset--color--brown) !important;}.has-muted-color{color: var(--wp--preset--color--muted) !important;}.has-confirmation-color{color: var(--wp--preset--color--confirmation) !important;}.has-error-color{color: var(--wp--preset--color--error) !important;}.has-light-color{color: var(--wp--preset--color--light) !important;}.has-medium-color{color: var(--wp--preset--color--medium) !important;}.has-dark-color{color: var(--wp--preset--color--dark) !important;}.has-red-color{color: var(--wp--preset--color--red) !important;}.has-purple-color{color: var(--wp--preset--color--purple) !important;}.has-focus-color{color: var(--wp--preset--color--focus) !important;}.has-white-25-color{color: var(--wp--preset--color--white-25) !important;}.has-white-50-color{color: var(--wp--preset--color--white-50) !important;}.has-white-100-color{color: var(--wp--preset--color--white-100) !important;}.has-white-300-color{color: var(--wp--preset--color--white-300) !important;}.has-white-500-color{color: var(--wp--preset--color--white-500) !important;}.has-white-700-color{color: var(--wp--preset--color--white-700) !important;}.has-white-default-color{color: var(--wp--preset--color--white-default) !important;}.has-blue-400-color{color: var(--wp--preset--color--blue-400) !important;}.has-blue-500-color{color: var(--wp--preset--color--blue-500) !important;}.has-blue-600-color{color: var(--wp--preset--color--blue-600) !important;}.has-blue-650-color{color: var(--wp--preset--color--blue-650) !important;}.has-blue-700-color{color: var(--wp--preset--color--blue-700) !important;}.has-blue-default-color{color: var(--wp--preset--color--blue-default) !important;}.has-blue-translucent-color{color: var(--wp--preset--color--blue-translucent) !important;}.has-green-600-color{color: var(--wp--preset--color--green-600) !important;}.has-green-700-color{color: var(--wp--preset--color--green-700) !important;}.has-green-default-color{color: var(--wp--preset--color--green-default) !important;}.has-black-50-color{color: var(--wp--preset--color--black-50) !important;}.has-black-100-color{color: var(--wp--preset--color--black-100) !important;}.has-black-200-color{color: var(--wp--preset--color--black-200) !important;}.has-black-300-color{color: var(--wp--preset--color--black-300) !important;}.has-black-400-color{color: var(--wp--preset--color--black-400) !important;}.has-black-500-color{color: var(--wp--preset--color--black-500) !important;}.has-black-700-color{color: var(--wp--preset--color--black-700) !important;}.has-black-translucent-color{color: var(--wp--preset--color--black-translucent) !important;}.has-black-default-color{color: var(--wp--preset--color--black-default) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-transparent-background-color{background-color: var(--wp--preset--color--transparent) !important;}.has-current-background-color{background-color: var(--wp--preset--color--current) !important;}.has-bg-background-color{background-color: var(--wp--preset--color--bg) !important;}.has-orange-500-background-color{background-color: var(--wp--preset--color--orange-500) !important;}.has-orange-default-background-color{background-color: var(--wp--preset--color--orange-default) !important;}.has-brown-background-color{background-color: var(--wp--preset--color--brown) !important;}.has-muted-background-color{background-color: var(--wp--preset--color--muted) !important;}.has-confirmation-background-color{background-color: var(--wp--preset--color--confirmation) !important;}.has-error-background-color{background-color: var(--wp--preset--color--error) !important;}.has-light-background-color{background-color: var(--wp--preset--color--light) !important;}.has-medium-background-color{background-color: var(--wp--preset--color--medium) !important;}.has-dark-background-color{background-color: var(--wp--preset--color--dark) !important;}.has-red-background-color{background-color: var(--wp--preset--color--red) !important;}.has-purple-background-color{background-color: var(--wp--preset--color--purple) !important;}.has-focus-background-color{background-color: var(--wp--preset--color--focus) !important;}.has-white-25-background-color{background-color: var(--wp--preset--color--white-25) !important;}.has-white-50-background-color{background-color: var(--wp--preset--color--white-50) !important;}.has-white-100-background-color{background-color: var(--wp--preset--color--white-100) !important;}.has-white-300-background-color{background-color: var(--wp--preset--color--white-300) !important;}.has-white-500-background-color{background-color: var(--wp--preset--color--white-500) !important;}.has-white-700-background-color{background-color: var(--wp--preset--color--white-700) !important;}.has-white-default-background-color{background-color: var(--wp--preset--color--white-default) !important;}.has-blue-400-background-color{background-color: var(--wp--preset--color--blue-400) !important;}.has-blue-500-background-color{background-color: var(--wp--preset--color--blue-500) !important;}.has-blue-600-background-color{background-color: var(--wp--preset--color--blue-600) !important;}.has-blue-650-background-color{background-color: var(--wp--preset--color--blue-650) !important;}.has-blue-700-background-color{background-color: var(--wp--preset--color--blue-700) !important;}.has-blue-default-background-color{background-color: var(--wp--preset--color--blue-default) !important;}.has-blue-translucent-background-color{background-color: var(--wp--preset--color--blue-translucent) !important;}.has-green-600-background-color{background-color: var(--wp--preset--color--green-600) !important;}.has-green-700-background-color{background-color: var(--wp--preset--color--green-700) !important;}.has-green-default-background-color{background-color: var(--wp--preset--color--green-default) !important;}.has-black-50-background-color{background-color: var(--wp--preset--color--black-50) !important;}.has-black-100-background-color{background-color: var(--wp--preset--color--black-100) !important;}.has-black-200-background-color{background-color: var(--wp--preset--color--black-200) !important;}.has-black-300-background-color{background-color: var(--wp--preset--color--black-300) !important;}.has-black-400-background-color{background-color: var(--wp--preset--color--black-400) !important;}.has-black-500-background-color{background-color: var(--wp--preset--color--black-500) !important;}.has-black-700-background-color{background-color: var(--wp--preset--color--black-700) !important;}.has-black-translucent-background-color{background-color: var(--wp--preset--color--black-translucent) !important;}.has-black-default-background-color{background-color: var(--wp--preset--color--black-default) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-transparent-border-color{border-color: var(--wp--preset--color--transparent) !important;}.has-current-border-color{border-color: var(--wp--preset--color--current) !important;}.has-bg-border-color{border-color: var(--wp--preset--color--bg) !important;}.has-orange-500-border-color{border-color: var(--wp--preset--color--orange-500) !important;}.has-orange-default-border-color{border-color: var(--wp--preset--color--orange-default) !important;}.has-brown-border-color{border-color: var(--wp--preset--color--brown) !important;}.has-muted-border-color{border-color: var(--wp--preset--color--muted) !important;}.has-confirmation-border-color{border-color: var(--wp--preset--color--confirmation) !important;}.has-error-border-color{border-color: var(--wp--preset--color--error) !important;}.has-light-border-color{border-color: var(--wp--preset--color--light) !important;}.has-medium-border-color{border-color: var(--wp--preset--color--medium) !important;}.has-dark-border-color{border-color: var(--wp--preset--color--dark) !important;}.has-red-border-color{border-color: var(--wp--preset--color--red) !important;}.has-purple-border-color{border-color: var(--wp--preset--color--purple) !important;}.has-focus-border-color{border-color: var(--wp--preset--color--focus) !important;}.has-white-25-border-color{border-color: var(--wp--preset--color--white-25) !important;}.has-white-50-border-color{border-color: var(--wp--preset--color--white-50) !important;}.has-white-100-border-color{border-color: var(--wp--preset--color--white-100) !important;}.has-white-300-border-color{border-color: var(--wp--preset--color--white-300) !important;}.has-white-500-border-color{border-color: var(--wp--preset--color--white-500) !important;}.has-white-700-border-color{border-color: var(--wp--preset--color--white-700) !important;}.has-white-default-border-color{border-color: var(--wp--preset--color--white-default) !important;}.has-blue-400-border-color{border-color: var(--wp--preset--color--blue-400) !important;}.has-blue-500-border-color{border-color: var(--wp--preset--color--blue-500) !important;}.has-blue-600-border-color{border-color: var(--wp--preset--color--blue-600) !important;}.has-blue-650-border-color{border-color: var(--wp--preset--color--blue-650) !important;}.has-blue-700-border-color{border-color: var(--wp--preset--color--blue-700) !important;}.has-blue-default-border-color{border-color: var(--wp--preset--color--blue-default) !important;}.has-blue-translucent-border-color{border-color: var(--wp--preset--color--blue-translucent) !important;}.has-green-600-border-color{border-color: var(--wp--preset--color--green-600) !important;}.has-green-700-border-color{border-color: var(--wp--preset--color--green-700) !important;}.has-green-default-border-color{border-color: var(--wp--preset--color--green-default) !important;}.has-black-50-border-color{border-color: var(--wp--preset--color--black-50) !important;}.has-black-100-border-color{border-color: var(--wp--preset--color--black-100) !important;}.has-black-200-border-color{border-color: var(--wp--preset--color--black-200) !important;}.has-black-300-border-color{border-color: var(--wp--preset--color--black-300) !important;}.has-black-400-border-color{border-color: var(--wp--preset--color--black-400) !important;}.has-black-500-border-color{border-color: var(--wp--preset--color--black-500) !important;}.has-black-700-border-color{border-color: var(--wp--preset--color--black-700) !important;}.has-black-translucent-border-color{border-color: var(--wp--preset--color--black-translucent) !important;}.has-black-default-border-color{border-color: var(--wp--preset--color--black-default) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-0-font-size{font-size: var(--wp--preset--font-size--0) !important;}.has-xs-font-size{font-size: var(--wp--preset--font-size--xs) !important;}.has-sm-font-size{font-size: var(--wp--preset--font-size--sm) !important;}.has-base-font-size{font-size: var(--wp--preset--font-size--base) !important;}.has-lg-font-size{font-size: var(--wp--preset--font-size--lg) !important;}.has-xl-font-size{font-size: var(--wp--preset--font-size--xl) !important;}.has-2-xl-font-size{font-size: var(--wp--preset--font-size--2-xl) !important;}.has-3-xl-font-size{font-size: var(--wp--preset--font-size--3-xl) !important;}.has-4-xl-font-size{font-size: var(--wp--preset--font-size--4-xl) !important;}.has-5-xl-font-size{font-size: var(--wp--preset--font-size--5-xl) !important;}.has-6-xl-font-size{font-size: var(--wp--preset--font-size--6-xl) !important;}.has-7-xl-font-size{font-size: var(--wp--preset--font-size--7-xl) !important;}.has-8-xl-font-size{font-size: var(--wp--preset--font-size--8-xl) !important;}.has-9-xl-font-size{font-size: var(--wp--preset--font-size--9-xl) !important;}.has-tiny-font-size{font-size: var(--wp--preset--font-size--tiny) !important;}.has-md-font-size{font-size: var(--wp--preset--font-size--md) !important;}.has-h-1-font-size{font-size: var(--wp--preset--font-size--h-1) !important;}.has-h-1-m-font-size{font-size: var(--wp--preset--font-size--h-1-m) !important;}.has-h-2-font-size{font-size: var(--wp--preset--font-size--h-2) !important;}.has-h-2-m-font-size{font-size: var(--wp--preset--font-size--h-2-m) !important;}.has-h-3-font-size{font-size: var(--wp--preset--font-size--h-3) !important;}.has-h-3-m-font-size{font-size: var(--wp--preset--font-size--h-3-m) !important;}.has-h-4-font-size{font-size: var(--wp--preset--font-size--h-4) !important;}.has-h-4-m-font-size{font-size: var(--wp--preset--font-size--h-4-m) !important;}.has-h-5-font-size{font-size: var(--wp--preset--font-size--h-5) !important;}.has-h-5-m-font-size{font-size: var(--wp--preset--font-size--h-5-m) !important;}.has-h-6-font-size{font-size: var(--wp--preset--font-size--h-6) !important;}.has-h-6-m-font-size{font-size: var(--wp--preset--font-size--h-6-m) !important;}.has-display-jumbo-font-size{font-size: var(--wp--preset--font-size--display-jumbo) !important;}.has-display-jumbo-m-font-size{font-size: var(--wp--preset--font-size--display-jumbo-m) !important;}.has-display-1-font-size{font-size: var(--wp--preset--font-size--display-1) !important;}.has-display-1-m-font-size{font-size: var(--wp--preset--font-size--display-1-m) !important;}.has-display-2-font-size{font-size: var(--wp--preset--font-size--display-2) !important;}.has-display-2-m-font-size{font-size: var(--wp--preset--font-size--display-2-m) !important;}.has-display-3-font-size{font-size: var(--wp--preset--font-size--display-3) !important;}.has-display-3-m-font-size{font-size: var(--wp--preset--font-size--display-3-m) !important;}.has-display-4-font-size{font-size: var(--wp--preset--font-size--display-4) !important;}.has-display-4-m-font-size{font-size: var(--wp--preset--font-size--display-4-m) !important;}.has-heading-font-family{font-family: var(--wp--preset--font-family--heading) !important;}.has-sans-font-family{font-family: var(--wp--preset--font-family--sans) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='wpa-css-css' href='https://peakofdataintegration.com/wp-content/plugins/honeypot/includes/css/wpa.css?ver=2.2.09' media='all' />
+<link rel='stylesheet' id='app/0-css' href='https://peakofdataintegration.com/wp-content/themes/safewp/public/css/app.075ad8.css' media='all' />
+<script src="https://peakofdataintegration.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://peakofdataintegration.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://peakofdataintegration.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://peakofdataintegration.com/wp-json/wp/v2/pages/2" /><link rel='shortlink' href='https://peakofdataintegration.com/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://peakofdataintegration.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpeakofdataintegration.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://peakofdataintegration.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpeakofdataintegration.com%2F&#038;format=xml" />
+<link rel="icon" href="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/12164915/cropped-peak-favicon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/12164915/cropped-peak-favicon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/12164915/cropped-peak-favicon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/12164915/cropped-peak-favicon-270x270.png" />
+		<style id="wp-custom-css">
+			:root :where(a:where(:not(.wp-element-button))) {
+    text-decoration: none;
+}		</style>
+		      <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TSTFHT9H');</script>
+<!-- End Google Tag Manager -->
+
+<!-- OneTrust Cookies Consent Notice start for peakofdataintegration.com -->
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"  type="text/javascript" charset="UTF-8" data-domain-script="019012e9-7c8a-7e41-a6cb-ad81dfe99557" ></script>
+<script type="text/javascript">
+function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end for peakofdataintegration.com -->        <noscript><style>.fade-in-up { opacity: 1 !important; }</style></noscript>
+  </head>
+  <body class="home wp-singular page-template-default page page-id-2 wp-embed-responsive wp-theme-safewp no-transition overscroll-none !overflow-y-scroll antialiased text-md font-sans font-normal transition-colors !mt-0 blog-3 bg-black-700 text-white" x-data="{ navOpen: false }" :class="navOpen ? 'nav-open' : ''">
+          <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TSTFHT9H"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->                    <div id="page_wrapper" class="page-wrapper relative bg-black-700 rounded transition-wrapper ease-linear duration-300 z-10">
+  <a class="sr-only focus:not-sr-only" href="#main">
+    Skip to content
+  </a>
+      <header class="site-header transition-transform duration-500 px-4 lg:px-8 w-full top-0 z-50 fixed flex justify-center"  :class="{'!translate-y-0': showHeader}" x-data="{showHeader: false}" @scroll.window="showHeader = (window.pageYOffset >= document.querySelector('main .safe-block:first-child').scrollHeight)" >
+  <div class="w-full max-w-7xl inner flex flex-nowrap flex-row items-center relative px-6 lg:px-8 md:mx-4 lg:mx-0 z-50 bg-black-500 rounded-b-sm text-dark transition-all duration-500 backdrop-blur-xl">
+    <a href="https://peakofdataintegration.com/" class="block brand pt-2 pb-3" title="Return to Home"><img src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/01/31163224/peak-of-data-and-ai-2025-logo.svg" class="logo h-auto mr-10 max-w-[90px] md:max-w-[102px]" alt="Peak of data and ai 2025 logo"  />
+    	</a>
+    <div class="ml-auto ctas flex flex-row gap-4 text-dark">
+      <a  href="https://web.cvent.com/event/17757419-6e98-4d88-baa6-60b17caada4a/websitePage:4c8d76f3-e258-4318-aff5-807d4e1c0aab?RefId=peakofdata2025" target="_blank"  class="smd:hidden whitespace-nowrap smd:!text-xs xsd:!px-1 btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  rel="noreferer noopener nofollow" x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>See Full Agenda</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">See Full Agenda</span></span></span></a>
+      <a  href="http://fme.ly/peakofdata25home" target="_blank"  class="whitespace-nowrap smd:!text-xs xsd:!px-1 btn xsmobile:text-sm inline-block btn-white bg-white text-dark transition-colors duration-300 text-center rounded-[999px] font-medium relative"  rel="noreferer noopener nofollow"><span class="inline-block inner py-2 px-5 w-full xsd:px-2">Register Now</span></a>
+    </div>
+    <div id="mainnav" class="inline-block pl-4 pointer-events-auto" @click="if (window.innerWidth < 920) { navOpen = !navOpen }" @mouseover="if (window.innerWidth >= 920) { navOpen = true }" @mouseleave="if (window.innerWidth >= 920) { navOpen = false }">
+            <button class="bg-white relative rounded-full inline-block w-10 h-10 py-4 px-3">
+        <span aria-hidden="true" class="block bg-blue-700 h-0.5 w-4 mb-1 transform pointer-events-none transition duration-500 ease-in-out" :class="{'translate-y-[3px]': navOpen,'': !navOpen }"></span>
+        <span aria-hidden="true" class="block bg-blue-700 h-0.5 w-4 transform pointer-events-none transition duration-500 ease-in-out" :class="{'-translate-y-[3px]': navOpen, '': !navOpen}"></span>
+        <div class="absolute opacity-0 z-40 pt-8 inline-block whitespace-nowrap -right-6 lg:-right-8 top-full min-w-[202px]" :class="navOpen ? 'opacity-100 translate-y-0 pointer-events-auto transition-all ease-in-out duration-300' : 'opacity-0 translate-y-3 pointer-events-none transition-all ease-in-out duration-300'">
+          <ul id="menu-main-nav" class="bg-dark text-light text-left rounded-sm relative z-10 overflow-hidden flex flex-col font-medium text-lg"><a href="https://peakofdataintegration.com/" class="btn-link inline-block first:pt-4 last:pb-4 py-2 px-6 hover:pl-8 hover:pr-4 hover:bg-black-400 transition-all">Home</a><a href="https://peakofdataintegration.com/schedule/" class="btn-link inline-block first:pt-4 last:pb-4 py-2 px-6 hover:pl-8 hover:pr-4 hover:bg-black-400 transition-all">Schedule</a><a href="https://peakofdataintegration.com/partner-summit/" class="btn-link inline-block first:pt-4 last:pb-4 py-2 px-6 hover:pl-8 hover:pr-4 hover:bg-black-400 transition-all">Partner Summit</a><a href="https://peakofdataintegration.com/registration/" class="btn-link inline-block first:pt-4 last:pb-4 py-2 px-6 hover:pl-8 hover:pr-4 hover:bg-black-400 transition-all">Registration</a><a href="https://peakofdataintegration.com/sponsorships/" class="btn-link inline-block first:pt-4 last:pb-4 py-2 px-6 hover:pl-8 hover:pr-4 hover:bg-black-400 transition-all">Sponsorships</a></ul>
+        </div>
+      </button>
+          </div>
+  </div>
+</header>
+    <main id="main" class="main transition-colors overflow-hidden relative z-10 rounded-b" x-data="window.safe.global_page_animations()" x-ref="container">
+           <section id="block_bed962023c8e2820f1c6c9cf3ba778cc" class="mdd:!pt-0 safe-block relative align wp-block-peak-of-data-hero px-6 md:px-8 bg-blue-700 text-white  p-top-default p-bottom-default" >
+    <div class="max-w-7xl min-h-screen lg:grid lg:grid-cols-2 mdd:!pt-8 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="logo text-right mdd:mb-18 lg:order-2">
+    <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/01/31163224/peak-of-data-and-ai-2025-logo.svg" class="inline-block max-w-[36vw]" alt="Peak of data and ai 2025 logo"  />
+    	  </div>
+  <div class="content lg:order-1">
+    <div class="conference-meta mb-6 lg:mb-18 mdd:text-xs">May 6–8, 2025 <svg class="inline mx-3" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg> Seattle, WA</div>
+    <h1 class="display-1 mdd:display-3 preserve-br">Unify.<br />
+Integrate.<br />
+Empower.</h1>
+  </div>
+    </div>
+    <div class="block-bg absolute inset-0 w-full h-full pointer-events-none">
+    <video class="bg-video object-cover w-full h-full" autoplay muted loop playsinline  poster="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/11162157/123w-SafeData-Web-Short-V2.png" >
+      <source src="https://cdn.safe.com/wp-content/uploads/sites/3/2024/06/11162117/123w-SafeData-Web-Short-V2.0-B-OffWhite.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  </section>
+
+
+<section id="block_c099be1bb3799072379906495ef03df0" class="align wp-block-sidenav-container safe-block relative align wp-block-sidenav-container px-6 md:px-8 bg-white-300 text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl min-h-[100px] !overflow-visible z-[1] block-inner relative container mx-auto"  x-data="window.safe.pinned_side_nav()" x-ref="container">
+      <div class="relative pin-container grid grid-cols-1 lg:grid-cols-4">
+    <div class="pin-wrap z-10 w-full lg:pr-6 lg:pt-8">
+  <div class="pin"  x-data="window.safe.pin_content(false, true, 1100)" x-ref="container" >
+    <div class="side-nav lg:pl-9 pt-12 md:pt-4 lg:pt-0 relative bg-white-300">
+        <div class="mobile-nav-scroller mdd:overflow-x-scroll mdd:full-width px-6 md:px-8 mdd:pb-4 lg:px-0 w-full flex flex-row mdd:whitespace-nowrap mdd:flex-nowrap mdd:gap-6 lg:flex-col">
+                                      <a href="#introduction" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Introduction</a>
+                                            <a href="#schedule" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Schedule</a>
+                                            <a href="#keynote" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Keynote Speakers</a>
+                                            <a href="#attend" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Why Attend?</a>
+                                            <a href="#training" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Pre-Conference Training</a>
+                                            <a href="#sponsors" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Event Sponsors</a>
+                                            <a href="#hotel" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">Accommodation</a>
+                                            <a href="#faq" class="block py-2 mdd:px-2 text-left w-full mdd:border-b-2 border-transparent [&#038;.active]:font-medium [&amp;.active]:border-blue-700 !no-underline">FAQs</a>
+                                              </div>
+        <div class="hidden lg:block track w-1 rounded bg-white absolute left-0 top-0">
+          <div class="marker rounded bg-blue-700 w-1 h-full max-h-10 absolute top-0 left-0 transition-all duration-300"></div>
+        </div>
+        <svg class="absolute lg:hidden right-0 top-full text-white-300" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path d="M0,0c17.7,0,32,14.3,32,32V0H0Z" style="fill:currentColor"/></svg> <svg class="absolute lg:hidden left-0 top-full text-white-300" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><path d="M32 0H0v32C0 14.3 14.3 0 32 0Z" style="fill:currentColor"/></svg>        <div class="bg-white-300 absolute left-0 bottom-full w-full h-8"></div>
+      </div>
+  </div>
+</div>
+    <div class="block-container-wrap lg:col-span-3 rounded relative overflow-hidden bg-white text-dark">
+<section id="block_bdb24526aa01116fde3325a2ff2f80e2" class="!px-0 !bg-blue-700 text-white safe-block relative align wp-block-text-marquee bg-blue-700 text-white  p-top-default p-bottom-default" >
+    <div class="max-w-screen !py-2 text-0 overflow-hidden whitespace-nowrap z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee text-xs inline-block tape whitespace-nowrap relative"><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span>&nbsp;<span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span>&nbsp;<span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span></div>
+      <div class="animate-marquee text-xs inline-block tape whitespace-nowrap relative"><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span>&nbsp;<span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span>&nbsp;<span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span><span class="">Live From Seattle, Washington<svg class="inline mx-4" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg></span></div>
+    </div>
+      </section>
+
+
+<section id="introduction" class="align wp-block-lottie-animation-intro safe-block relative align wp-block-lottie-animation-intro px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl grid grid-cols-1 gap-6 md:gap-14 md:grid-cols-3 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="block-intro-wrap z-0 relative text-left md:col-span-2 md:order-2" >
+              <h2 class=" block-title text-blue-700">
+                The next Peak of Data and AI is coming to Seattle, Washington!
+      </h2>
+              <div class="mt-6 relative z-0 block-intro orange-links  text-lg  sm:mt-6"><b>What is the Peak of Data and AI?</b><br />
+The Peak of Data and AI is the premier event for data and AI innovators, hosted by the creators of FME—the only All-Data, Any-AI Platform. Over three transformative days, you’ll explore the power of data integration and AI. From creating workflows to building AI agents, data integration and AI drive efficiency and deliver unprecedented insights. <br />
+<br />
+Whether you’re an experienced FME user or just beginning your data journey, the Peak offers expert-led sessions, inspiring keynotes, and unparalleled networking opportunities to reimagine what’s possible with data and AI. Be among the first to witness groundbreaking updates and build connections that empower data-driven solutions. <br />
+<br />
+Secure your spot today for an incredible experience!</div>
+              <div class="flex flex-wrap gap-6 items-center mt-10">
+          <a  href="http://fme.ly/peakofdata25home" target=""  class=" btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>Register Now</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">Register Now</span></span></span></a>
+                </div>
+      </div>
+  <div class="feature-images md:gap-5 md:order-1 md:pl-4 md:pr-8">
+    <div class="grid grid-cols-2 gap-6 md:grid-cols-1">
+      <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2024/05/30234508/city-of-seattle.png" class="inline-block max-w-full h-auto" alt="City of seattle"  />
+    	      <div class="lottie-animation max-w-full h-auto" animation-json="https://cdn.safe.com/wp-content/uploads/sites/3/2024/05/30234839/automate.json"  x-data="window.safe.play_lottie_animation(true, true)" x-ref="container" ></div>
+    </div>
+  </div>
+    </div>
+      </section>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="schedule" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_41efb67fa0fb3c1266d9b59f021e628d" class=" spacing-sm safe-block relative align wp-block-cropped-title px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span><span class="pr-16">Schedule</span></div>
+    </div>
+      </section>
+
+
+<section id="schedule" class="align wp-block-schedule safe-block relative align wp-block-schedule px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden"  x-data="window.safe.growing_circle()" x-ref="container">
+      <div class="schedule p-4 pb-14 pt-8 lg:p-6 lg:pb-10 rounded relative overflow-hidden bg-blue-700 text-white">
+    <div class="circle growing-circle bg-blue-650 rounded-full aspect-square absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-auto w-[200%] z-0 scale-0"></div>
+                  <div class="item z-10 relative grid grid-cols-1 gap-6 lg:grid-cols-12 lg:px-1.5 pt-6 pb-8 first:pt-0 last:pb-0 border-b border-current last:border-b-0">
+          <div class="lg:col-span-4 date font-medium text-sm"><svg class="inline mr-2.5" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>Monday May 5, 2025</div>
+          <div class="lg:col-span-8 description text-sm">Safe Software invites all certified Partners to start their week with the exclusive <a href="https://peakofdataintegration.com/partner-summit/">2025 Partner Summit</a>.</div>
+        </div>
+              <div class="item z-10 relative grid grid-cols-1 gap-6 lg:grid-cols-12 lg:px-1.5 pt-6 pb-8 first:pt-0 last:pb-0 border-b border-current last:border-b-0">
+          <div class="lg:col-span-4 date font-medium text-sm"><svg class="inline mr-2.5" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>Tuesday May 6, 2025</div>
+          <div class="lg:col-span-8 description text-sm">Get a head start with our Tuesday morning <a href="https://peakofdataintegration.com/agenda/#training">Pre-Conference Training workshops</a>. These add-ons to standard conference passes provide access to a variety of expert-led courses taught by the Safe Software team and our trusted Partners.<br />
+<br />
+After lunch, the Peak of Data and AI 2025 will officially begin with the first plenary sessions of the conference.<br />
+<br />
+Tuesday evening, join us for our conference happy hour at the Hyatt Regency Seattle to network and connect with members of the FME Community.</div>
+        </div>
+              <div class="item z-10 relative grid grid-cols-1 gap-6 lg:grid-cols-12 lg:px-1.5 pt-6 pb-8 first:pt-0 last:pb-0 border-b border-current last:border-b-0">
+          <div class="lg:col-span-4 date font-medium text-sm"><svg class="inline mr-2.5" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>Wednesday May 7, 2025</div>
+          <div class="lg:col-span-8 description text-sm">Day 2 is all about <a href="https://peakofdataintegration.com/agenda/#sessions">breakout sessions</a>. Join talks on a range of topics, including FME tips and tricks, industry spotlights, and more.<br />
+<br />
+Additionally, for the first time ever at a Peak of Data and AI event, we will  be offering free <a href="https://peakofdataintegration.com/agenda/#exam">FME certification exams</a> on Wednesday morning and afternoon. <br />
+<br />
+After an action-packed day and a few hours of downtime, cut loose at the evening social.</div>
+        </div>
+              <div class="item z-10 relative grid grid-cols-1 gap-6 lg:grid-cols-12 lg:px-1.5 pt-6 pb-8 first:pt-0 last:pb-0 border-b border-current last:border-b-0">
+          <div class="lg:col-span-4 date font-medium text-sm"><svg class="inline mr-2.5" width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="4" r="4" fill="currentColor"/></svg>Thursday May 8, 2025</div>
+          <div class="lg:col-span-8 description text-sm">On the final day of the conference, attendees will spend the morning attending <a href="https://peakofdataintegration.com/agenda/#sessions">breakout sessions</a>. After lunch, the conference will wrap up with an afternoon of plenary sessions.</div>
+        </div>
+            </div>
+    </div>
+      </section>
+
+
+<section id="block_0ff4ce37b937fc8fce960da80cc22188" class="alignwide wp-block-section-heading safe-block relative alignwide wp-block-section-heading px-6 md:px-8 bg-light text-dark  p-top-none p-bottom-small" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden"  x-data="window.safe.section_heading_image_shrink()" x-ref="container">
+      <div class="flex flex-wrap gap-6 items-center mt-10 xsmobile:justify-center">
+          <a  href="https://web.cvent.com/event/17757419-6e98-4d88-baa6-60b17caada4a/websitePage:4c8d76f3-e258-4318-aff5-807d4e1c0aab?RefId=peakofdata2025" target="_blank"  class=" btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  rel="noreferer noopener nofollow" x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>See Full Agenda</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">See Full Agenda</span></span></span></a>
+          <a  href="#training" target=""  class=" group btn xsmobile:text-sm btn-arrow inline-block pb-1 font-medium" >Pre-Conference Training<span class="btn-icon inline-block align-middle ml-2 border-1.5 border-current relative overflow-hidden transition-all duration-500 ease-in-out group-[.hovered]:bg-current group-hover:bg-current rounded-full ml-2 min-w-[35px]"><svg class="group-[.hovered]:invert group-hover:invert group-[.hovered]:translate-x-full group-hover:translate-x-full h-auto transition-all duration-500  w-10" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg><svg class="absolute top-0 left-0 -translate-x-full group-[.hovered]:translate-x-0 group-hover:translate-x-0 h-auto transition-all duration-500  w-10" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="" style="fill:var(--text-bg-color);"/>
+</svg></span></a>
+      </div>
+    </div>
+      </section>
+
+
+<section id="block_f6cb1278c96f18b7cdf4b8af9eeafa35" class="align wp-block-w-y-s-i-w-y-g safe-block relative align wp-block-w-y-s-i-w-y-g px-6 md:px-8 bg-light text-dark  p-top-none p-bottom-default" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="wp-editor roomy-images max-w-2xl ">
+          <p><small>*This agenda is subject to change*</small></p>
+
+    
+  </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="keynote" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_6fa3778f76278515169c7d41a89a6b2c" class=" spacing-sm safe-block relative align wp-block-cropped-title px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span><span class="pr-16">Keynote Speakers</span></div>
+    </div>
+      </section>
+
+
+<section id="block_301c2c460aaf29cac0f4e9e3937e99e8" class="alignwide wp-block-section-heading safe-block relative alignwide wp-block-section-heading px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden"  x-data="window.safe.section_heading_image_shrink()" x-ref="container">
+      <div class="block-intro-wrap z-0 relative text-left " >
+                  <div class="mt-6 relative z-0 block-intro orange-links text-lg max-w-4xl ml-0  sm:mt-6">We are thrilled to welcome an extraordinary group of keynote presenters to the Peak of Data and AI mainstage this May. Each speaker is innovative, inspirational, and a thought leader in their respective field.</div>
+          </div>
+    </div>
+      </section>
+
+
+<section id="block_8f99fd63b3c2c6919aa956e15f19a2da" class="alignwide wp-block-image-features safe-block relative alignwide wp-block-image-features px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid gap-6 lg:gap-8 md:grid-cols-2 lg:grid-cols-4">
+              <div class="item text-sm">
+          <div class="image-wrap mb-8 text-center">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/01/15132228/MarkSanborn-PeakofData-keynote.png" class="rounded-sm inline-block h-auto w-full max-w-full" alt="MarkSanborn PeakofData keynote"  />
+    	          </div>
+          <div class="feature-body text-left">
+                          <h5 class="mb-6">Mark Sanborn</h5>
+                                      <p class="mb-6">Mark Sanborn, CSP, CPAE, is an international bestselling author and award-winning keynote speaker on leadership, customer service, business growth, and organizational performance.</p>
+                                  </div>
+        </div>
+              <div class="item text-sm">
+          <div class="image-wrap mb-8 text-center">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/01/15131936/BrianEvergree-PeakofData-keynote.png" class="rounded-sm inline-block h-auto w-full max-w-full" alt="BrianEvergree PeakofData keynote"  />
+    	          </div>
+          <div class="feature-body text-left">
+                          <h5 class="mb-6">Brian Evergreen</h5>
+                                      <p class="mb-6">Brian is a tech visionary whose insights are sought after by companies that are changing the world as they explore new ways to transform their organizations in the changing world of Artificial Intelligence.</p>
+                                  </div>
+        </div>
+              <div class="item text-sm">
+          <div class="image-wrap mb-8 text-center">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/01/15131939/HillaryPalmer-PeakofData-keynote.png" class="rounded-sm inline-block h-auto w-full max-w-full" alt="HillaryPalmer PeakofData keynote"  />
+    	          </div>
+          <div class="feature-body text-left">
+                          <h5 class="mb-6">Hillary Palmer</h5>
+                                      <p class="mb-6">With over 14 years of experience in GIS technology and project management, Hillary specializes in developing geospatial solutions tailored to the needs of state and local governments, Federal programs, and industry. </p>
+                                  </div>
+        </div>
+              <div class="item text-sm">
+          <div class="image-wrap mb-8 text-center">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/02/06143337/Jesse-Hamlin.png" class="rounded-sm inline-block h-auto w-full max-w-full" alt="Jesse-Hamlin"  />
+    	          </div>
+          <div class="feature-body text-left">
+                          <h5 class="mb-6">Jesse Hamlin</h5>
+                                      <p class="mb-6">Jesse Hamlin is Senior GIS Officer for The HALO Trust and joined the organization in 2014.  He is responsible for GIS and IM across all HALO programmes globally.</p>
+                                  </div>
+        </div>
+          </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="attend" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_e83a4d05fa75aa769abe8f5d3bb9ae1f" class=" spacing-sm safe-block relative align wp-block-cropped-title px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span><span class="pr-16">Why Attend</span></div>
+    </div>
+      </section>
+
+
+<section id="block_d1181d4786bc9bb50acb344580e28576" class="align wp-block-steps safe-block relative align wp-block-steps px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden"  x-data="window.safe.scrolling_features()" x-ref="container">
+      <div class="schedule features-wrap relative">
+                  <div id="block_d1181d4786bc9bb50acb344580e28576_feature_0" class="item last:relative last-z-10 mb-10 rounded bg-blue-700 text-white px-6 pt-6 pb-8">
+          <div class="flex flex-row justify-between gap-2 mb-24 lg:mb-11">
+            <h4 class="max-w-md">Be a Part of FME’s Future</h4>
+            <div class="description display-jumbo !overflow-visible text-right">01</div>
+          </div>
+          <div class="max-w-sm">
+            Join exclusive, live plenary sessions to hear from data pioneers including Safe CEO Don Murray and other industry thought leaders.
+          </div>
+        </div>
+              <div id="block_d1181d4786bc9bb50acb344580e28576_feature_1" class="item last:relative last-z-10 mb-10 rounded bg-blue-650 text-white px-6 pt-6 pb-8">
+          <div class="flex flex-row justify-between gap-2 mb-24 lg:mb-11">
+            <h4 class="max-w-md">Hear Expert Insights</h4>
+            <div class="description display-jumbo !overflow-visible text-right">02</div>
+          </div>
+          <div class="max-w-sm">
+            Hear firsthand how FME is being used in unique and groundbreaking ways by our diverse community of experts, partners, and everyday users.
+          </div>
+        </div>
+              <div id="block_d1181d4786bc9bb50acb344580e28576_feature_2" class="item last:relative last-z-10 mb-10 rounded bg-blue-400 text-white px-6 pt-6 pb-8">
+          <div class="flex flex-row justify-between gap-2 mb-24 lg:mb-11">
+            <h4 class="max-w-md">Build Your Global Network</h4>
+            <div class="description display-jumbo !overflow-visible text-right">03</div>
+          </div>
+          <div class="max-w-sm">
+            The FME Community spans companies, industries and countries. Meet attendees to chat, network and build connections that drive the world of data.
+          </div>
+        </div>
+            </div>
+    </div>
+      </section>
+
+
+<section id="block_e0c282070ae25499e9c498ea50a599a8" class="align wp-block-w-y-s-i-w-y-g safe-block relative align wp-block-w-y-s-i-w-y-g px-6 md:px-8 bg-light text-dark  p-top-none p-bottom-default" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="wp-editor roomy-images max-w-2xl ">
+          <a  href="http://fme.ly/peakofdata25home" target="_BLANK"  class=" btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>Save My Seat</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">Save My Seat</span></span></span></a>
+
+
+    
+  </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="training" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_f7046229ff9e8f7fb699ec1f7c67f0c3" class=" md:px-0 safe-block relative align wp-block-cropped-title bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span><span class="pr-16">Pre-Conference Training</span></div>
+    </div>
+      </section>
+
+
+<section id="block_6e070019c80be16ea54eb34c1a5dbde9" class="alignwide wp-block-section-heading safe-block relative alignwide wp-block-section-heading px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden"  x-data="window.safe.section_heading_image_shrink()" x-ref="container">
+      <div class="block-intro-wrap z-0 relative text-left " >
+              <h2 class=" block-title text-blue-700">
+                 Elevate Your FME Expertise.
+      </h2>
+              <div class="mt-6 relative z-0 block-intro orange-links text-lg max-w-4xl ml-0  sm:mt-6">Looking for additional hands-on training before the Peak of Data and AI officially begins? Add a Pre-Conference Training Session to your conference pass.</div>
+          </div>
+    </div>
+      </section>
+
+
+<section id="block_b1f9febb29911b1e5ddca55a644bfb77" class="align is-style-twocardsrow wp-block-features safe-block relative align is-style-twocardsrow wp-block-features px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid grid-cols-1 gap-6 lg:gap-8 md:grid-cols-2">
+                  <div class="feature">
+          <div class="item basis-full text-md h-full flex flex-col">
+  <div class="feature-body grow flex flex-col">
+        <hr class="border-t-current mb-8" />
+            <div class=" flex mb-4 font-medium flex-row space-x-3 items-center">
+              <div class="icon">
+                    <svg class="inline-block h-auto max-w-full h-auto w-8 min-w-8 text-current" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11.0337 4.80298L20.1507 13.9199L14.0297 20.0409L4.92383 10.9241L5.69802 5.58942L11.0337 4.80298ZM7.02202 6.91048L6.51621 10.3958L14.0303 17.919L18.0294 13.9199L10.5063 6.39692L7.02202 6.91048Z" fill="currentColor"/>
+<path d="M8.43008 9.16997C8.89952 9.16997 9.28008 8.78941 9.28008 8.31997C9.28008 7.85053 8.89952 7.46997 8.43008 7.46997C7.96064 7.46997 7.58008 7.85053 7.58008 8.31997C7.58008 8.78941 7.96064 9.16997 8.43008 9.16997Z" fill="currentColor"/>
+</svg>        </div>
+            <h5 class="">Get Even More Out of Peak</h5>
+    </div>
+    <p class=" grow">Add a Pre-Conference Training Session to your conference pass for just an additional $200 USD!</p>
+      </div>
+</div>
+        </div>
+                      <div class="feature">
+          <div class="item basis-full text-md h-full flex flex-col">
+  <div class="feature-body grow flex flex-col">
+        <hr class="border-t-current mb-8" />
+            <div class=" flex mb-4 font-medium flex-row space-x-3 items-center">
+              <div class="icon">
+                    <svg class="inline-block h-auto max-w-full h-auto w-8 min-w-8 text-current" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.0902 11.8699H10.0802C9.71013 11.8699 9.41016 12.1698 9.41016 12.5399V12.5499C9.41016 12.9199 9.71013 13.2199 10.0802 13.2199H10.0902C10.4602 13.2199 10.7602 12.9199 10.7602 12.5499V12.5399C10.7602 12.1698 10.4602 11.8699 10.0902 11.8699Z" fill="currentColor"/>
+<path d="M10.0902 9.83984H10.0802C9.71013 9.83984 9.41016 10.1398 9.41016 10.5098V10.5198C9.41016 10.8899 9.71013 11.1898 10.0802 11.1898H10.0902C10.4602 11.1898 10.7602 10.8899 10.7602 10.5198V10.5098C10.7602 10.1398 10.4602 9.83984 10.0902 9.83984Z" fill="currentColor"/>
+<path d="M10.0902 7.81982H10.0802C9.71013 7.81982 9.41016 8.11979 9.41016 8.48982V8.49982C9.41016 8.86985 9.71013 9.16982 10.0802 9.16982H10.0902C10.4602 9.16982 10.7602 8.86985 10.7602 8.49982V8.48982C10.7602 8.11979 10.4602 7.81982 10.0902 7.81982Z" fill="currentColor"/>
+<path d="M12.1199 9.83984H12.1099C11.7399 9.83984 11.4399 10.1398 11.4399 10.5098V10.5198C11.4399 10.8899 11.7399 11.1898 12.1099 11.1898H12.1199C12.49 11.1898 12.7899 10.8899 12.7899 10.5198V10.5098C12.7899 10.1398 12.49 9.83984 12.1199 9.83984Z" fill="currentColor"/>
+<path d="M12.1199 7.81982H12.1099C11.7399 7.81982 11.4399 8.11979 11.4399 8.48982V8.49982C11.4399 8.86985 11.7399 9.16982 12.1099 9.16982H12.1199C12.49 9.16982 12.7899 8.86985 12.7899 8.49982V8.48982C12.7899 8.11979 12.49 7.81982 12.1199 7.81982Z" fill="currentColor"/>
+<path d="M14.14 11.8699H14.13C13.7599 11.8699 13.46 12.1698 13.46 12.5399V12.5499C13.46 12.9199 13.7599 13.2199 14.13 13.2199H14.14C14.51 13.2199 14.81 12.9199 14.81 12.5499V12.5399C14.81 12.1698 14.51 11.8699 14.14 11.8699Z" fill="currentColor"/>
+<path d="M14.14 9.83984H14.13C13.7599 9.83984 13.46 10.1398 13.46 10.5098V10.5198C13.46 10.8899 13.7599 11.1898 14.13 11.1898H14.14C14.51 11.1898 14.81 10.8899 14.81 10.5198V10.5098C14.81 10.1398 14.51 9.83984 14.14 9.83984Z" fill="currentColor"/>
+<path d="M17.5 6.40991V14.6199H6.5V6.40991H17.5ZM18.75 5.15991H5.25V15.8699H18.75V5.15991Z" fill="currentColor"/>
+<path d="M6.24012 6.40991H6.12012V14.6199H6.24012V6.40991Z" fill="currentColor"/>
+<path d="M6.31006 6.40991H6.06006V14.6199H6.31006V6.40991Z" fill="currentColor"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M19.5 18.2649H4.5V17.0149H19.5V18.2649Z" fill="currentColor"/>
+</svg>        </div>
+            <h5 class="">Learn From FME Experts</h5>
+    </div>
+    <p class=" grow">FME Experts from Safe Software will lead these specialized courses, and our partner, con terra, will also lead a specialized Python course.</p>
+      </div>
+</div>
+        </div>
+                    </div>
+    </div>
+      </section>
+
+
+<section id="block_a09f60e3677f38ae6965ee1dd1e53f16" class="align wp-block-w-y-s-i-w-y-g safe-block relative align wp-block-w-y-s-i-w-y-g px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-none" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="wp-editor roomy-images max-w-5xl ">
+          <p>Training Sessions will take place on <strong>Tuesday, May 6th from 9:00 AM to 12:00 PM</strong> and include breakfast and lunch.</p>
+<p>Scroll through our selection of Pre-Conference Training courses below:</p>
+
+    
+  </div>
+    </div>
+      </section>
+
+
+<section id="block_675f5e9f635ff97053246d407a4cbd1a" class="!px-0 safe-block relative align wp-block-peak-of-data-feature-cards bg-light text-dark  p-top-none p-bottom-default" >
+    <div class="max-w-screen z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="topics px-6 md:px-8 pb-6 overflow-x-scroll mt-25 flex flex-row flex-nowrap gap-4 md:gap-8">
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Advanced Automations in FME Flow</div>
+            With Automations, you can set up integration workflows to run on a schedule or in response to events even more quickly. FME Flow’s Automations interface enables users unfamiliar with scripting or web integrations to specify what they want done and when. Happy FME users refer to this as &#8220;Set it and Forget It.&#8221; We&#8217;ll equip learners to set up automated data integration for their organization so that data can flow freely without manual effort, covering advanced techniques including Automation parameters, the Automations writer, and the split-merge block.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Data Integration with ArcGIS and FME</div>
+            Learn how to create Esri Geodatabase and ArcGIS Online translations and transformations, and work with data structures specifically for use in ArcGIS. Topics covered will include domains, subtypes, metadata, aliases, and other complexities related to Esri attributes and geometries. You will also gain a better understanding of the different ways FME and ArcGIS technology work together.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Data Virtualization with FME</div>
+            Data Virtualization enables seamless access to and integration of data from multiple diverse sources. This session will introduce you to the value of Data Virtualization, how it fits within the FME ecosystem, and its potential to transform data access and integration without requiring any technical knowledge. Join us to gain insights into secure and efficient data access and explore methods for connecting to and managing data in real time.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Dynamic Workflows</div>
+            Dynamic workspaces let you create workflows for self-serve data integration, workflows that can be applied to any dataset regardless of its schema, or workflows that make maintenance easier because they won’t break when the underlying data changes. Learn about the components of dynamic workspaces and how to create them, from simple to advanced. This session includes training on the new and powerful SchemaScanner transformer.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">FME Form Best Practices</div>
+            FME Form is all about saving you time. This workshop will show you tips and tricks for faster Workspace authoring, including feature caching, partial runs, Visual Preview, and data-aware transformer dialogs. We’ll also cover features that show you how to Compare Workspaces and annotate your Parameters.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">FME &amp; AI </div>
+            AI is everywhere and FME is no exception. This session will empower participants to effectively harness AI technologies within FME, enhancing their data transformation and analysis capabilities. Whether looking to optimise existing workflows or explore new AI-driven possibilities, the session provides practical insights and techniques. We’ll look at the foundational knowledge of FME and its application in AI-driven projects, explore the integration of AI services through the custom transformers available on the FME Hub. We’ll also learn how to interact with public AI services and discover methods to run queries against locally installed, non-public facing AI services, ensuring secure and efficient data processing. 
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Getting Started with APIs</div>
+            Want to interact with APIs? Over 14,000 APIs are available publicly, opening up a whole new world of data, applications, sensors, and business systems for you to connect. We’ll show you how to access and integrate these APIs using FME so that you can connect to any web service with FME. Additionally, we’ll cover new functionality that lets you quickly start making API calls using the Open API specification.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Getting Started with Augmented Reality</div>
+            Join us for a hands-on session focused on transforming 2D geospatial data into engaging 3D experiences you can view in augmented reality. You’ll learn how to plan and execute a data transformation workflow, create an interactive AR experience, and explore best practices for visualizing models in real-world settings. This workshop is ideal for those who have a strong grasp of FME basics.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Enhancing Database Workflows with FME</div>
+            Dive deep into intermediate and advanced topics like optimizing performance, managing deployment environments, working with multiple geometry columns, configuring advanced JDBC parameters, ensuring robust security, and harnessing the processing power of your database. Learn practical tips, discover new techniques, and explore the latest advancements in FME’s database capabilities. Perfect for professionals looking to streamline their integration projects and stay ahead in the data-driven world.<br />
+
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Getting Started with FME</div>
+            Are you new to FME? This course introduces the essential components and capabilities of FME through hands-on problem-solving exercises. It is a great start to becoming an efficient user of FME. Learn how to integrate with spreadsheets and spatial data, without any coding. No prior FME or GIS experience is required.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Powering up your FME Workspaces with Python</div>
+            Learn how to use simple Python scripts to accomplish tasks beyond what’s possible with standard FME tools and transformers. Through practical coding exercises, you will execute Python scripts before, after, and during an FME translation. With FME supporting Python 3 for years, you will continue to be able to integrate Python into your FME workflows.
+          </div>
+        </div>
+              <div class="topic flex flex-col rounded p-8 text-white bg-black min-w-[77vw] md:max-w-[314px] md:min-w-[36vw] lg:min-w-[25vw]">
+          <div class="content grow">
+            <div class="h6 mb-4">Real-Time Data Stream Processing</div>
+            FME Form has long been able to work with event streams. Its strength, however, has been in bulk/batch-based processing. Recent releases of FME have made collecting and processing high-volume data streams in real time much easier and more powerful. You’ll learn about the use cases for working with high-volume data streams and build a workspace that can capture and process millions of events per minute. We’ll then publish our workflow to FME Flow, where we’ll introduce you to the FME Flow Streams feature that lets you infinitely scale processing and configure alerts to ensure your processing is always performing as expected.
+          </div>
+        </div>
+          </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="sponsors" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_46f987e04d0298940cb27a96c8a48836" class=" spacing-sm safe-block relative align wp-block-cropped-title px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span><span class="pr-16">Event Sponsors</span></div>
+    </div>
+      </section>
+
+
+<section id="block_cf3168e10c7312d62063cec620971550" class="align wp-block-text-features safe-block relative align wp-block-text-features px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-small" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="block-intro-wrap z-0 relative text-left max-w-4xl mb-6" >
+              <h4 class=" block-title">
+                We are thrilled to share the incredible group of organizations helping us bring the Peak of Data &amp; AI 2025 to life. We couldn’t execute top-tier events without their help! 
+      </h4>
+              </div>
+  <div class="flex flex-col md:flex-row justify-center space-y-20 md:space-y-0 md:space-x-20 text-center">
+                  <div class="item basis-full md:basis-1/2 text-sm">
+                                      </div>
+            </div>
+    </div>
+      </section>
+
+
+<section id="block_269d26dd46e59399edeac245aa298f98" class="alignwide is-style-cards wp-block-image-features safe-block relative alignwide is-style-cards wp-block-image-features px-6 md:px-8 bg-light text-dark  p-top-none p-bottom-small" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="block-intro-wrap z-0 relative text-left max-w-3xl mb-20" >
+              <h3 class=" block-title text-blue-700">
+                Apex Sponsors: <br />
+
+      </h3>
+              </div>
+      <div class="grid gap-6 lg:gap-8 md:grid-cols-2 lg:grid-cols-3">
+              <div class="item text-sm rounded px-4 py-8 md:p-10 bg-white text-dark">
+          <div class="image-wrap mb-6 md:mb-8">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04143541/Peakofdata-Consortech-logo.jpg" class="rounded-sm inline-block h-auto w-full max-w-full" alt="Peakofdata Consortech logo"  />
+    	          </div>
+          <div class="feature-body text-left">
+                                      <p class="mb-6">Consortech is a consulting firm specializing in Geospatial Performance, founded in 1989. Our team of GIS and IT experts focuses on stabilizing and upgrading ArcGIS and FME platforms, optimizing and automating processes with FME, and securing ArcGIS integrations with enterprise systems. Whether you need strategic advice, hands-on project delivery, or expert-led training, we’re here to help your GIS department operate at its best.</p>
+                                  </div>
+        </div>
+              <div class="item text-sm rounded px-4 py-8 md:p-10 bg-white text-dark">
+          <div class="image-wrap mb-6 md:mb-8">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04143542/Peakofdata-Conterra-logo.jpg" class="rounded-sm inline-block h-auto w-full max-w-full" alt="Peakofdata Conterra logo"  />
+    	          </div>
+          <div class="feature-body text-left">
+                                      <p class="mb-6">con terra specializes in geospatial data integration and digital twin solutions, leveraging the power of FME and proprietary extensions to seamlessly connect, transform and automate spatial and non-spatial data workflows. As a leading partner of Safe Software for more than 25 years, con terra enables organizations to create accurate digital twins that improve decision-making and operational efficiency.</p>
+                                  </div>
+        </div>
+              <div class="item text-sm rounded px-4 py-8 md:p-10 bg-white text-dark">
+          <div class="image-wrap mb-6 md:mb-8">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04143543/Peakofdata-trimble-logo.jpg" class="rounded-sm inline-block h-auto w-full max-w-full" alt="Peakofdata trimble logo"  />
+    	          </div>
+          <div class="feature-body text-left">
+                                      <p class="mb-6">Trimble is transforming the way people move, build, and live. Core technologies in positioning, modeling, and data analytics connect the digital and physical worlds to improve our customers’ productivity, quality, safety, transparency, and sustainability.</p>
+                                  </div>
+        </div>
+          </div>
+    </div>
+      </section>
+
+
+<section id="block_0b14510c8def86262be4ae9a8fb56360" class="align wp-block-two-column safe-block relative align wp-block-two-column px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid gap-8 md:grid-cols-2">
+    <div class="col left-content wp-editor roomy-images">
+      <h4 style="text-align: left">Crest Sponsors:</h4>
+<p><img decoding="async" class="wp-image-1061 alignnone" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150044/Peakofdata-Locus-logo-1-300x130.png" alt="" width="252" height="109" srcset="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150044/Peakofdata-Locus-logo-1-300x130.png 300w, https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150044/Peakofdata-Locus-logo-1.png 405w" sizes="(max-width: 252px) 100vw, 252px" /><small>Locus is a leading data integration consultancy and trusted Safe Software Partner, empowering organisations globally with expert FME solutions. Through consulting, training, and support, we give businesses everything they need to succeed with FME &#8211; helping them streamline workflows, automate processes, and unlock the full potential of their data.</small></p>
+<p>&nbsp;</p>
+
+    </div>
+    <div class="col right-content wp-editor roomy-images">
+      <h4>Trailhead Sponsors:<img decoding="async" class="alignnone size-medium wp-image-1060" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150012/Peakofdata-trailhead-logo-300x108.png" alt="" width="300" height="108" srcset="https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150012/Peakofdata-trailhead-logo-300x108.png 300w, https://cdn.safe.com/wp-content/uploads/sites/3/2025/03/04150012/Peakofdata-trailhead-logo.png 736w" sizes="(max-width: 300px) 100vw, 300px" /></h4>
+
+    </div>
+  </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="block_136e7b435c3254b21fb2e3f55ce44d78" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<div id="hotel" class="safe-block sidenav-block-group max-w-full overflow-x-hidden" >
+  <div class="acf-innerblocks-container">
+<section id="block_ba8a654d33671d38df051c1f3bf85925" class=" spacing-sm safe-block relative align wp-block-cropped-title px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-default" >
+    <div class="!pb-2 !pt-4 text-0 overflow-hidden whitespace-nowrap max-w-7xl !pb-0 z-[1] block-inner relative container mx-auto" >
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span></div>
+      <div class="animate-marquee-slow display-1 inline-block tape whitespace-nowrap relative"><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span><span class="pr-16">Accommodation</span></div>
+    </div>
+      </section>
+
+
+<section id="block_da8a785f6c9296bc97d5a0963d1d6a95" class="align is-style-default wp-block-large-feature-image safe-block relative align is-style-default wp-block-large-feature-image px-6 md:px-8 bg-light text-dark  p-top-default p-bottom-large" >
+    <div class="max-w-6xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div itemscope class="grid lg:grid-cols-2 mdd:gap-12 lg:gap-12 items-start">
+    <div class="">
+      <div class="block-intro-wrap z-0 relative text-left " >
+              <h2 class=" block-title text-blue-700">
+                Secure your stay and book your hotel for the event. 
+      </h2>
+              <div class="mt-6 relative z-0 block-intro orange-links text-lg  sm:mt-6">For your convenience, we’ve reserved a block of guest rooms at a discounted rate at the <a href="https://www.hyatt.com/en-US/group-booking/SEARS/G-PDI5" target="_blank">Hyatt Regency Seattle</a>, where the conference is taking place. Enjoy a seamless experience with everything you need for an exceptional conference week, all in one place.<br />
+<br />
+Rooms are filling up quickly! Reserve yours today through our conference booking link.</div>
+              <div class="flex flex-wrap gap-6 items-center mt-10">
+          <a  href="https://www.hyatt.com/en-US/group-booking/SEARS/G-PDI5" target="_blank"  class=" btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  rel="noreferer noopener nofollow" x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>Reserve Your Room</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">Reserve Your Room</span></span></span></a>
+      </div>
+      </div>
+    </div>
+    <div class="lg:pl-12">
+                        <img decoding="async" src="https://cdn.safe.com/wp-content/uploads/sites/3/2025/02/13145201/PeakofData-hotel-hyatt.png" class="rounded w-full h-auto" alt="PeakofData hotel hyatt"  />
+    	                  </div>
+  </div>
+    </div>
+      </section>
+
+</div>
+</div>
+
+
+<section id="faq" class="mdd:rounded-t safe-block relative alignwide is-style-arrows bg-black-500 text-white wp-block-accordion px-6 md:px-8 bg-dark text-white  p-top-default p-bottom-default" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid grid-cols-1 lg:grid-cols-3">
+    <div class="arrow hidden lg:block">
+      <svg class="max-w-full h-auto" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+        <div class="accordion lg:col-span-2 relative"  x-data="{selected:0}" >
+      <div class="block-intro-wrap z-0 relative text-left mb-6 lg:mb-8" >
+              <h3 class=" block-title">
+                General Questions
+      </h3>
+                        </div>
+              <div id="item0" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 0 ? selected = 0 : selected = null">
+              <span>Is there a difference between the FME User Conferences and The Peak of Data and AI events?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 0 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container0" x-bind:style="selected == 0 ? 'max-height: ' + $refs.container0.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">No. The Peak of Data and AI events are a continuation of what we used to call FME User Conferences. New users and those considering trying FME can get just as much out of these events as seasoned data integrators.</span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item1" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 1 ? selected = 1 : selected = null">
+              <span>Why is the event being hosted in Seattle?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 1 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container1" x-bind:style="selected == 1 ? 'max-height: ' + $refs.container1.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>We had great success hosting the Peak of Data Integration 2023 in a new city (Bonn, Germany). We’re excited to continue exploring the benefits of hosting in a different city.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item2" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 2 ? selected = 2 : selected = null">
+              <span>Where is the event taking place?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 2 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container2" x-bind:style="selected == 2 ? 'max-height: ' + $refs.container2.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>The event will take place at the <a href="https://www.hyatt.com/en-US/group-booking/SEARS/G-PDI5" target="_blank" rel="noopener">Hyatt Regency Seattle</a>.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item3" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 3 ? selected = 3 : selected = null">
+              <span>Will there be a Partner Summit?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 3 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container3" x-bind:style="selected == 3 ? 'max-height: ' + $refs.container3.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Yes. The 2025 Partner Summit will be taking place on May 5, 2025 at the Hyatt Regency Seattle. The Partner Summit is a pre-conference day of learning and networking reserved for certified Safe Software partners only.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item4" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 4 ? selected = 4 : selected = null">
+              <span>I am new to FME or have never used it before, is there value in attending for me?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 4 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container4" x-bind:style="selected == 4 ? 'max-height: ' + $refs.container4.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">Yes! There is value for every level of FME user, including those who have never tried it. We will have a variety of sessions targeted at all attendees, along with ample time to get to know members of the FME community, ask questions, and learn what it’s all about. </span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item5" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 5 ? selected = 5 : selected = null">
+              <span>Will there be virtual components of the conference? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 5 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container5" x-bind:style="selected == 5 ? 'max-height: ' + $refs.container5.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">No. We will not offer virtual registration for the conference and will not be live-streaming any of the sessions. </span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item6" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 6 ? selected = 6 : selected = null">
+              <span>Will sessions be recorded for later on-demand viewing?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 6 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container6" x-bind:style="selected == 6 ? 'max-height: ' + $refs.container6.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">Yes, we will be recording select plenary and breakout sessions, which we will release about a month after the conference. The recorded content will not be gated and can be viewed by everyone in our </span><a href="https://fme.safe.com/presentations/"><span style="font-weight: 400">presentation gallery. </span></a><span style="font-weight: 400">However; not every session will be recorded and shared, so attending in person is recommended to access  the full experience. </span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item7" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 7 ? selected = 7 : selected = null">
+              <span>Will there be a Solutions Area at the 2025 Peak of Data and AI event?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 7 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container7" x-bind:style="selected == 7 ? 'max-height: ' + $refs.container7.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Yes! We will be bringing back &#8216;Base Camp&#8217; at the Peak of Data and AI 2025, which will consist of a Technical Solutions Area, Sales Solutions Lounge, as well as other stations staffed by Safe Software staff to promote engaging conversations and knowledge sharing on all things FME and Safe Software programs.</p>
+
+            </div>
+          </div>
+        </div>
+            <svg class="lg:hidden absolute top-8 left-8 z-[-1]" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+      </div>
+    </div>
+      </section>
+
+
+<section id="block_66cae396eef676e49dc15a3684fe7745" class="mdd:rounded-t safe-block relative alignwide bg-black-500 text-white is-style-arrows wp-block-accordion px-6 md:px-8 bg-dark text-white  p-top-default p-bottom-default" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid grid-cols-1 lg:grid-cols-3">
+    <div class="arrow hidden lg:block">
+      <svg class="max-w-full h-auto" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+        <div class="accordion lg:col-span-2 relative"  x-data="{selected:0}" >
+      <div class="block-intro-wrap z-0 relative text-left mb-6 lg:mb-8" >
+              <h3 class=" block-title">
+                Registration Questions
+      </h3>
+                        </div>
+              <div id="item0" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 0 ? selected = 0 : selected = null">
+              <span>When will registration open?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 0 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container0" x-bind:style="selected == 0 ? 'max-height: ' + $refs.container0.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Registration is now open! You can register <a href="http://fme.ly/peakofdata25home" target="_blank" rel="noopener">here</a>.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item1" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 1 ? selected = 1 : selected = null">
+              <span>What does a conference pass include?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 1 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container1" x-bind:style="selected == 1 ? 'max-height: ' + $refs.container1.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">Full conference passes include 2.5 days of content, breakfast, lunch and refreshments throughout the day, and a ticket to the conference social event, which includes dinner.</span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item2" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 2 ? selected = 2 : selected = null">
+              <span>How long will Early Bird pricing last? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 2 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container2" x-bind:style="selected == 2 ? 'max-height: ' + $refs.container2.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Starting <strong>March 1</strong>, Regular Pricing will go into effect at <strong>$1,390 USD</strong> and remain until the conference begins in May.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item3" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 3 ? selected = 3 : selected = null">
+              <span> I purchased a ticket, but I can no longer attend. Can I get a refund?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 3 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container3" x-bind:style="selected == 3 ? 'max-height: ' + $refs.container3.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Yes, we understand that plans change. You can modify or cancel your registration at any time by clicking the link in your confirmation email and entering the order number from your registration.</p>
+<p>Please note that cancellations made on or before April 4, 2025, will receive a full refund, minus a 5% processing fee. Cancellations made on or before April 18, 2025, will receive a 50% refund. Any cancellations made after April 18, 2025, will not receive a refund.</p>
+<p>Please email us at <a href="mailto:events@safe.com">events@safe.com</a> if you have any additional questions about our refund policy.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item4" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 4 ? selected = 4 : selected = null">
+              <span>Will you have a group rate for conference passes? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 4 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container4" x-bind:style="selected == 4 ? 'max-height: ' + $refs.container4.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">Yes! If you are purchasing 8 passes or more, an automated discount will be applied to your cart to reflect the group rate.</span></p>
+<p><b>Please note</b><span style="font-weight: 400"> &#8211; in order to receive the group rate discount, all passes must be made in the same order.</span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item5" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 5 ? selected = 5 : selected = null">
+              <span>Will there be virtual components of the conference? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 5 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container5" x-bind:style="selected == 5 ? 'max-height: ' + $refs.container5.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">No. We will not offer virtual registration for the conference and will not be live-streaming any of the sessions.</span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item6" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 6 ? selected = 6 : selected = null">
+              <span>Will there be day-passes available for the event?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 6 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container6" x-bind:style="selected == 6 ? 'max-height: ' + $refs.container6.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>At this time, we are encouraging full conference attendance; however, we may release day passes in the New Year. We will communicate this as more details become available.</p>
+
+            </div>
+          </div>
+        </div>
+            <svg class="lg:hidden absolute top-8 left-8 z-[-1]" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+      </div>
+    </div>
+      </section>
+
+
+<section id="block_eb0a9a3e8cbeb10d8e6652900bb4bb4c" class="mdd:rounded-t safe-block relative alignwide bg-black-500 text-white is-style-arrows wp-block-accordion px-6 md:px-8 bg-dark text-white  p-top-default p-bottom-default" >
+    <div class="max-w-7xl z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <div class="grid grid-cols-1 lg:grid-cols-3">
+    <div class="arrow hidden lg:block">
+      <svg class="max-w-full h-auto" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+        <div class="accordion lg:col-span-2 relative"  x-data="{selected:0}" >
+      <div class="block-intro-wrap z-0 relative text-left mb-6 lg:mb-8" >
+              <h3 class=" block-title">
+                Travel Questions
+      </h3>
+                        </div>
+              <div id="item0" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 0 ? selected = 0 : selected = null">
+              <span>Are there hotel blocks available in association with the conference? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 0 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container0" x-bind:style="selected == 0 ? 'max-height: ' + $refs.container0.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">We currently have one hotel block set up on-site at the Hyatt Regency Seattle. Additional hotel blocks may be considered and added in the months leading up to the conference. To book a room at the Hyatt under the room block, click <a href="https://www.hyatt.com/en-US/group-booking/SEARS/G-PDI5">here</a>. </span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item1" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 1 ? selected = 1 : selected = null">
+              <span>Will Safe Software provide Visa Letters for attendees travelling to Seattle from international destinations? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 1 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container1" x-bind:style="selected == 1 ? 'max-height: ' + $refs.container1.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p><span style="font-weight: 400">Yes, for Visa Letter requests, please email </span><a href="mailto:events@safe.com"><span style="font-weight: 400">events@safe.com</span></a><span style="font-weight: 400"> </span></p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item2" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 2 ? selected = 2 : selected = null">
+              <span>Will Safe Software provide Invitation Letters for the event? </span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 2 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container2" x-bind:style="selected == 2 ? 'max-height: ' + $refs.container2.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>Yes! Please see our Invitation Letter template <a href="https://drive.google.com/file/d/1XSMN0STyZm7QQYLmIoEn0vA7N_MptIoQ/view?usp=sharing">here</a>.</p>
+
+            </div>
+          </div>
+        </div>
+              <div id="item3" class="group relative border-b border-titanium-400">
+          <button type="button" class="flex items-center font-medium gap-2 justify-between w-full px-0 py-2 lg:py-4 group-first:pt-0 text-left" @click="selected !== 3 ? selected = 3 : selected = null">
+              <span>Will Speakers or Sponsors get any assistance with their travel fees?</span>
+              <span class="accordion-toggle relative transition-transform duration-500" :class="selected == 3 ? 'rotate-45' : '-rotate-45'">
+                <svg class="w-16 h-16" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="30" height="30" viewBox="0 0 30 30">
+  <path d="m22.5 15-7-7h-3.8l5.6 5.6H7.5v2.8h9.8L11.7 22h3.8l7-7z" class="group-hover:mix-blend-difference transition-all duration-500 ease-in-out" style="fill:currentColor;"/>
+</svg>              </span>
+          </button>
+          <div class="relative overflow-hidden transition-[max-height] max-h-0 duration-500"  x-ref="container3" x-bind:style="selected == 3 ? 'max-height: ' + $refs.container3.scrollHeight + 'px' : ''" >
+            <div class="format-wysiwyg wp-editor pb-8 md:pr-14 text-sm">
+              <p>No, at this time, all speakers and sponsors are responsible for their own travel and accommodation expenses, unless explicitly informed otherwise by Safe Software in advance.</p>
+
+            </div>
+          </div>
+        </div>
+            <svg class="lg:hidden absolute top-8 left-8 z-[-1]" xmlns="http://www.w3.org/2000/svg" width="185.5" height="185.5" viewBox="0 0 185.5 185.5"><path d="m181.4 181.4 4.1-143.8L147.9 0l-2.8 115.5-96.8-96.8-29.6 29.6 96.8 96.8L0 147.9l37.6 37.6 143.8-4.1Z" style="fill:#3e3e3d;stroke-width:0"/></svg>    </div>
+      </div>
+    </div>
+      </section>
+
+</div>
+  </div>
+    </div>
+      </section>
+
+
+<section id="block_e02c7c49d9a417ee393e39e0f5e5854e" class="align wp-block-divider safe-block relative align wp-block-divider px-6 md:px-8 bg-white-300 text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-7xl !py-0 z-[1] block-inner relative container mx-auto overflow-hidden" >
+      <hr class="border-t-blue-700 my-0" />
+    </div>
+      </section>
+
+
+<section id="signup" class="align is-style-wideform wp-block-form-feature safe-block relative align is-style-wideform wp-block-form-feature px-6 md:px-8 bg-white-300 text-dark  p-top-default p-bottom-default" >
+    <div class="max-w-6xl overflow-visible z-[1] block-inner relative container mx-auto" >
+      <div class="grid grid-cols-1 gap-12 md:gap-20 lg:grid-cols-2 lg:gap-24 xl:gap-30">
+    <div class="max-w-3xl">
+      <div class="block-intro-wrap z-0 relative text-left " >
+              <h2 class=" block-title display-3 text-blue-700">
+                Sign up.<br />
+Stay in the loop.
+      </h2>
+              <div class="mt-6 relative z-0 block-intro orange-links  text-lg  sm:mt-6 text-blue-700">Get exclusive updates and all the important information about The Peak of Data and AI 2025. Secure your spot in FME’s future, today.</div>
+                    </div>
+    </div>
+    <div class="feature-image lg:pl-4">
+                              <div>
+          
+                <div class='gf_browser_safari gf_browser_iphone gform_wrapper gravity-theme gform-theme--no-framework' data-form-theme='gravity-theme' data-form-index='0' id='gform_wrapper_1' ><div id='gf_1' class='gform_anchor' tabindex='-1'></div>
+                        <div class='gform_heading'>
+							<p class='gform_required_legend'>&quot;<span class="gfield_required gfield_required_asterisk">*</span>&quot; indicates required fields</p>
+                        </div><form method='post' enctype='multipart/form-data' target='gform_ajax_frame_1' id='gform_1'  action='/#gf_1' data-formid='1' novalidate> 
+ <input type='hidden' class='gforms-pum' value='{"closepopup":false,"closedelay":0,"openpopup":false,"openpopup_id":0}' />
+                        <div class='gform-body gform_body'><div id='gform_fields_1' class='gform_fields top_label form_sublabel_below description_below validation_below'><div id="field_1_1" class="gfield gfield--type-text gfield--input-type-text gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_1_1" ><label class='gfield_label gform-field-label' for='input_1_1'>First Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_1' id='input_1_1' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></div><div id="field_1_7" class="gfield gfield--type-text gfield--input-type-text gfield--width-full gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_1_7" ><label class='gfield_label gform-field-label' for='input_1_7'>Last Name<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_text'><input name='input_7' id='input_1_7' type='text' value='' class='large'     aria-required="true" aria-invalid="false"   /></div></div><div id="field_1_3" class="gfield gfield--type-email gfield--input-type-email gfield_contains_required field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_1_3" ><label class='gfield_label gform-field-label' for='input_1_3'>Business Email<span class="gfield_required"><span class="gfield_required gfield_required_asterisk">*</span></span></label><div class='ginput_container ginput_container_email'>
+                            <input name='input_3' id='input_1_3' type='email' value='' class='large'    aria-required="true" aria-invalid="false"  />
+                        </div></div><div id="field_1_4" class="gfield gfield--type-text gfield--input-type-text field_sublabel_below gfield--no-description field_description_below field_validation_below gfield_visibility_visible"  data-js-reload="field_1_4" ><label class='gfield_label gform-field-label' for='input_1_4'>Company</label><div class='ginput_container ginput_container_text'><input name='input_4' id='input_1_4' type='text' value='' class='large'      aria-invalid="false"   /></div></div><fieldset id="field_1_5" class="gfield gfield--type-consent gfield--type-choice gfield--input-type-consent field_sublabel_below gfield--no-description field_description_below hidden_label field_validation_below gfield_visibility_visible"  data-js-reload="field_1_5" ><legend class='gfield_label gform-field-label gfield_label_before_complex' >Consent</legend><div class='ginput_container ginput_container_consent'><input name='input_5.1' id='input_1_5_1' type='checkbox' value='1'    aria-invalid="false"   /> <label class="gform-field-label gform-field-label--type-inline gfield_consent_label" for='input_1_5_1' >Send me updates from Safe Software (I can unsubscribe at any time). <a href="https://www.safe.com/legal/#privacy-policy" target="_blank">Privacy Policy</a></label><input type='hidden' name='input_5.2' value='Send me updates from Safe Software (I can unsubscribe at any time). &lt;a href=&quot;https://www.safe.com/legal/#privacy-policy&quot; target=&quot;_blank&quot;&gt;Privacy Policy&lt;/a&gt;' class='gform_hidden' /><input type='hidden' name='input_5.3' value='1' class='gform_hidden' /></div></fieldset></div></div>
+        <div class='gform-footer gform_footer top_label'> <div class="btn-right"><button type='submit' id='gform_submit_button_1'  x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container" class='btn inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative submit-form gform_button button' onclick='gform.submission.handleButtonClick(this);' data-submission-type='submit' value='Submit'  /><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2">Submit<span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">Submit</span></span></span></button> &nbsp;</div> <input type='hidden' name='gform_ajax' value='form_id=1&amp;title=&amp;description=&amp;tabindex=0&amp;theme=gravity-theme&amp;styles=[]&amp;hash=3255f46fc45b86cbaf8a2bb0bf8868e6' />
+            <input type='hidden' class='gform_hidden' name='gform_submission_method' data-js='gform_submission_method_1' value='iframe' />
+            <input type='hidden' class='gform_hidden' name='gform_theme' data-js='gform_theme_1' id='gform_theme_1' value='gravity-theme' />
+            <input type='hidden' class='gform_hidden' name='gform_style_settings' data-js='gform_style_settings_1' id='gform_style_settings_1' value='[]' />
+            <input type='hidden' class='gform_hidden' name='is_submit_1' value='1' />
+            <input type='hidden' class='gform_hidden' name='gform_submit' value='1' />
+            
+            <input type='hidden' class='gform_hidden' name='gform_unique_id' value='' />
+            <input type='hidden' class='gform_hidden' name='state_1' value='WyJ7XCI1LjFcIjpcImQ5NDQ4YjYwY2IwNGQzMzk4OTEwN2FjMzNhNTdmMDY1XCIsXCI1LjJcIjpcIjA1NTNkNTA3OTM2MGIyNDJjZWVhNWQ4YzNiOWUxNGZiXCIsXCI1LjNcIjpcImQ5NDQ4YjYwY2IwNGQzMzk4OTEwN2FjMzNhNTdmMDY1XCJ9IiwiN2Q0N2ZiMjQ5YzZkNDBjNWUwOTRhN2NhNThiNDZiYzUiXQ==' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_target_page_number_1' id='gform_target_page_number_1' value='0' />
+            <input type='hidden' autocomplete='off' class='gform_hidden' name='gform_source_page_number_1' id='gform_source_page_number_1' value='1' />
+            <input type='hidden' name='gform_field_values' value='' />
+            
+        </div>
+                        </form>
+                        </div>
+		                <iframe style='display:none;width:0px;height:0px;' src='about:blank' name='gform_ajax_frame_1' id='gform_ajax_frame_1' title='This iframe contains the logic required to handle Ajax powered Gravity Forms.'></iframe>
+		                <script>
+gform.initializeOnLoaded( function() {gformInitSpinner( 1, 'https://peakofdataintegration.com/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery('#gform_ajax_frame_1').on('load',function(){var contents = jQuery(this).contents().find('*').html();var is_postback = contents.indexOf('GF_AJAX_POSTBACK') >= 0;if(!is_postback){return;}var form_content = jQuery(this).contents().find('#gform_wrapper_1');var is_confirmation = jQuery(this).contents().find('#gform_confirmation_wrapper_1').length > 0;var is_redirect = contents.indexOf('gformRedirect(){') >= 0;var is_form = form_content.length > 0 && ! is_redirect && ! is_confirmation;var mt = parseInt(jQuery('html').css('margin-top'), 10) + parseInt(jQuery('body').css('margin-top'), 10) + 100;if(is_form){jQuery('#gform_wrapper_1').html(form_content.html());if(form_content.hasClass('gform_validation_error')){jQuery('#gform_wrapper_1').addClass('gform_validation_error');} else {jQuery('#gform_wrapper_1').removeClass('gform_validation_error');}setTimeout( function() { /* delay the scroll by 50 milliseconds to fix a bug in chrome */ jQuery(document).scrollTop(jQuery('#gform_wrapper_1').offset().top - mt); }, 50 );if(window['gformInitDatepicker']) {gformInitDatepicker();}if(window['gformInitPriceFields']) {gformInitPriceFields();}var current_page = jQuery('#gform_source_page_number_1').val();gformInitSpinner( 1, 'https://peakofdataintegration.com/wp-content/plugins/gravityforms/images/spinner.svg', true );jQuery(document).trigger('gform_page_loaded', [1, current_page]);window['gf_submitting_1'] = false;}else if(!is_redirect){var confirmation_content = jQuery(this).contents().find('.GF_AJAX_POSTBACK').html();if(!confirmation_content){confirmation_content = contents;}jQuery('#gform_wrapper_1').replaceWith(confirmation_content);jQuery(document).scrollTop(jQuery('#gf_1').offset().top - mt);jQuery(document).trigger('gform_confirmation_loaded', [1]);window['gf_submitting_1'] = false;wp.a11y.speak(jQuery('#gform_confirmation_message_1').text());}else{jQuery('#gform_1').append(contents);if(window['gformRedirect']) {gformRedirect();}}jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "current_page", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, current_page );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );} );
+</script>
+
+        </div>
+          </div>
+  </div>
+    </div>
+      </section>
+    </main>
+  <footer class="site-footer bg-black-700 text-white md:-mt-8 md:pt-0 px-4 pb-10 md:px-6 md:pb-44" x-data="window.safe.footer_spin()" x-ref="container">
+  <div class="container wide mx-auto max-w-6xl">
+    <div class="flex flex-col md:flex-row md:items-end">
+      <div class="basis-full md:basis-3/4 md:mb-0">
+        <svg class="footer-spin -rotate-90 max-w-[50vw] h-auto mdd:ml-auto mdd:-mb-6 mdd:-mt-8" xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" fill="none"><rect width="440" height="440" fill="#002CFA" rx="220"/><path fill="#FFF" d="M192.316 115.215h40.837l91.637 104.787h-40.837l-91.637-104.787Z"/><path fill="#FFF" d="M192.316 324.785h40.837l91.637-104.787h-40.837l-91.637 104.787Z"/><path fill="#FFF" d="M115.21 236.544h194.238v-33.09H115.21v33.09Z"/></svg>      </div>
+      <div class="basis-full md:basis-1/4 footer-spin-trigger">
+        <p class="text-sm">A conference hosted by</p>
+<p><a href="https://www.safe.com/"><img decoding="async" class="alignnone size-full wp-image-166486" src="https://fme.safe.com/wp-content/uploads/sites/2/2023/02/safe-software-logo-white-1.svg" alt="" /></a></p>
+<p>A human-first approach to utilizing the world’s data.</p>
+
+        <div class="flex flex-wrap gap-6 items-center text-sm">
+          <a  href="https://www.safe.com" target=""  class=" btn xsmobile:text-sm inline-block btn-outline cursor-follower-container follower-invert-text bg-transparent border-1.5 border-current transition-colors duration-300 text-center rounded-[999px] font-medium relative"  x-data="window.safe.circle_cursor_follower(1, true)" x-ref="container"><span class="relative inline-block inner py-2 px-5 w-full xsd:px-2 "><span>Learn More</span><span class="mask invisible block bg-current absolute inset-0 inner py-2 px-5"><span class="text-bg">Learn More</span></span></span></a>
+          <a  href="https://www.safe.com/careers/" target=""  class=" inline-block md:py-3  xsmobile:text-sm text-md " >Careers</a>
+      </div>
+      </div>
+    </div>
+    <hr class="border-t-black-400 my-6 md:mt-14" />
+    <div class="flex flex-col md:flex-row md:flex-wrap w-full text-xs">
+            <div class="basis-full md:basis-1/2 mb-6 md:mb-0 ">
+                  Safe Software respectfully acknowledges that we live, learn and work on the traditional and unceded territories of the Kwantlen, Katzie, and Semiahmoo First Nations.
+              </div>
+      <div class="basis-full md:basis-1/2 mb-10 md:mb-6 md:text-right">
+        <div class="copy-right desktop_nav:inline-block mb-5 desktop_nav:mb-0 desktop_nav:mr-6">&copy; 2025 Safe Software Inc</div>
+              </div>
+    </div>
+  </div>
+</footer>
+<button @click="window.scrollTo(0,0)" class="transition-opacity opacity-0 invisible scroll-up group inlin-block fixed z-50 right-3 md:right-5 bottom-10 md:bottom-16">
+  <svg class="w-10 md:w-20 h-auto transition-all bg-red group-hover:bg-black rounded-full" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M40 24L24 39.1111L24 47.2566L36.8 35.0545L36.8 56L43.2 56L43.2 35.0545L56 47.2566L56 39.1111L40 24Z" class="transition-all fill-black group-hover:fill-white" />
+  </svg>
+</button>
+</div>
+                <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/sites\/3\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/safewp\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Start of Async HubSpot Analytics Code -->
+<script type="text/javascript">
+(function(d,s,i,r) {
+if (d.getElementById(i)){return;}
+var n=d.createElement(s),e=d.getElementsByTagName(s)[0];
+n.id=i;n.src='//js.hs-analytics.net/analytics/'+(Math.ceil(new Date()/r)*r)+'/45333115.js';
+e.parentNode.insertBefore(n, e);
+})(document,"script","hs-analytics",300000);
+</script>
+<!-- End of Async HubSpot Analytics Code -->
+<link rel='stylesheet' id='gform_basic-css' href='https://peakofdataintegration.com/wp-content/plugins/gravityforms/assets/css/dist/basic.min.css?ver=2.9.6.1' media='all' />
+<script src="https://peakofdataintegration.com/wp-content/plugins/honeypot/includes/js/wpa.js?ver=2.2.09" id="wpascript-js"></script>
+<script id="wpascript-js-after">
+wpa_field_info = {"wpa_field_name":"jkzaum9437","wpa_field_value":979043,"wpa_add_test":"no"}
+</script>
+<script src="https://peakofdataintegration.com/wp-content/plugins/wp-armour-extended/includes/js/wpae.js?ver=1.38" id="wpaescript-js"></script>
+<script id="app/0-js-extra">
+var SafeWP = {"coveo_ui_version":null,"coveo_api_key":null,"coveo_org_id":null,"blog_id":"3","site_url":"https:\/\/peakofdataintegration.com"};
+</script>
+<script id="app/0-js-before">
+!function(){"use strict";var e,r={},n={};function o(e){var t=n[e];if(void 0!==t)return t.exports;var u=n[e]={exports:{}};return r[e].call(u.exports,u,u.exports,o),u.exports}o.m=r,o.amdO={},e=[],o.O=function(r,n,t,u){if(!n){var i=1/0;for(l=0;l<e.length;l++){n=e[l][0],t=e[l][1],u=e[l][2];for(var f=!0,a=0;a<n.length;a++)(!1&u||i>=u)&&Object.keys(o.O).every((function(e){return o.O[e](n[a])}))?n.splice(a--,1):(f=!1,u<i&&(i=u));if(f){e.splice(l--,1);var c=t();void 0!==c&&(r=c)}}return r}u=u||0;for(var l=e.length;l>0&&e[l-1][2]>u;l--)e[l]=e[l-1];e[l]=[n,t,u]},o.d=function(e,r){for(var n in r)o.o(r,n)&&!o.o(e,n)&&Object.defineProperty(e,n,{enumerable:!0,get:r[n]})},o.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},o.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},function(){var e={666:0};o.O.j=function(r){return 0===e[r]};var r=function(r,n){var t,u,i=n[0],f=n[1],a=n[2],c=0;if(i.some((function(r){return 0!==e[r]}))){for(t in f)o.o(f,t)&&(o.m[t]=f[t]);if(a)var l=a(o)}for(r&&r(n);c<i.length;c++)u=i[c],o.o(e,u)&&e[u]&&e[u][0](),e[u]=0;return o.O(l)},n=self.webpackChunk_roots_bud_sage=self.webpackChunk_roots_bud_sage||[];n.forEach(r.bind(null,0)),n.push=r.bind(null,n.push.bind(n))}()}();
+</script>
+<script src="https://peakofdataintegration.com/wp-content/themes/safewp/public/js/app.ea8a77.js" id="app/0-js"></script>
+<script src="https://peakofdataintegration.com/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381" id="wp-dom-ready-js"></script>
+<script src="https://peakofdataintegration.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script src="https://peakofdataintegration.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script id="wp-a11y-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2025-03-25 15:37:15+0000","generator":"GlotPress\/4.0.1","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"en_CA"},"Notifications":["Notifications"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+</script>
+<script src="https://peakofdataintegration.com/wp-includes/js/dist/a11y.min.js?ver=3156534cc54473497e14" id="wp-a11y-js"></script>
+<script defer='defer' src="https://peakofdataintegration.com/wp-content/plugins/gravityforms/js/jquery.json.min.js?ver=2.9.6.1" id="gform_json-js"></script>
+<script id="gform_gravityforms-js-extra">
+var gform_i18n = {"datepicker":{"days":{"monday":"Mo","tuesday":"Tu","wednesday":"We","thursday":"Th","friday":"Fr","saturday":"Sa","sunday":"Su"},"months":{"january":"January","february":"February","march":"March","april":"April","may":"May","june":"June","july":"July","august":"August","september":"September","october":"October","november":"November","december":"December"},"firstDay":0,"iconText":"Select date"}};
+var gf_legacy_multi = [];
+var gform_gravityforms = {"strings":{"invalid_file_extension":"This type of file is not allowed. Must be one of the following:","delete_file":"Delete this file","in_progress":"in progress","file_exceeds_limit":"File exceeds size limit","illegal_extension":"This type of file is not allowed.","max_reached":"Maximum number of files reached","unknown_error":"There was a problem while saving the file on the server","currently_uploading":"Please wait for the uploading to complete","cancel":"Cancel","cancel_upload":"Cancel this upload","cancelled":"Cancelled"},"vars":{"images_url":"https:\/\/peakofdataintegration.com\/wp-content\/plugins\/gravityforms\/images"}};
+var gf_global = {"gf_currency_config":{"name":"Canadian Dollar","symbol_left":"$","symbol_right":"CAD","symbol_padding":" ","thousand_separator":",","decimal_separator":".","decimals":2,"code":"CAD"},"base_url":"https:\/\/peakofdataintegration.com\/wp-content\/plugins\/gravityforms","number_formats":[],"spinnerUrl":"https:\/\/peakofdataintegration.com\/wp-content\/plugins\/gravityforms\/images\/spinner.svg","version_hash":"89575ea58627b39a90983f80fc467b11","strings":{"newRowAdded":"New row added.","rowRemoved":"Row removed","formSaved":"The form has been saved.  The content contains the link to return and complete the form."}};
+</script>
+<script defer='defer' src="https://peakofdataintegration.com/wp-content/plugins/gravityforms/js/gravityforms.min.js?ver=2.9.6.1" id="gform_gravityforms-js"></script>
+<script defer='defer' src="https://peakofdataintegration.com/wp-content/plugins/gravityforms/assets/js/dist/utils.min.js?ver=a8f8e72876ba5bc3f797026fe4225946" id="gform_gravityforms_utils-js"></script>
+<script defer='defer' src="https://peakofdataintegration.com/wp-content/plugins/gravityforms/assets/js/dist/vendor-theme.min.js?ver=639b4ac21c17c9dc304b05db4a3d3293" id="gform_gravityforms_theme_vendors-js"></script>
+<script id="gform_gravityforms_theme-js-extra">
+var gform_theme_config = {"common":{"form":{"honeypot":{"version_hash":"89575ea58627b39a90983f80fc467b11"},"ajax":{"ajaxurl":"https:\/\/peakofdataintegration.com\/wp-admin\/admin-ajax.php","ajax_submission_nonce":"7c586db680","i18n":{"step_announcement":"Step %1$s of %2$s, %3$s","unknown_error":"There was an unknown error processing your request. Please try again."}}}},"hmr_dev":"","public_path":"https:\/\/peakofdataintegration.com\/wp-content\/plugins\/gravityforms\/assets\/js\/dist\/","config_nonce":"638060ed3c"};
+</script>
+<script defer='defer' src="https://peakofdataintegration.com/wp-content/plugins/gravityforms/assets/js/dist/scripts-theme.min.js?ver=a00f827ff5444913010975cb6bfb8673" id="gform_gravityforms_theme-js"></script>
+<script>
+gform.initializeOnLoaded( function() { jQuery(document).on('gform_post_render', function(event, formId, currentPage){if(formId == 1) {} } );jQuery(document).on('gform_post_conditional_logic', function(event, formId, fields, isInit){} ) } );
+</script>
+<script>
+gform.initializeOnLoaded( function() {jQuery(document).trigger("gform_pre_post_render", [{ formId: "1", currentPage: "1", abort: function() { this.preventDefault(); } }]);                if (event && event.defaultPrevented) {                return;         }        const gformWrapperDiv = document.getElementById( "gform_wrapper_1" );        if ( gformWrapperDiv ) {            const visibilitySpan = document.createElement( "span" );            visibilitySpan.id = "gform_visibility_test_1";            gformWrapperDiv.insertAdjacentElement( "afterend", visibilitySpan );        }        const visibilityTestDiv = document.getElementById( "gform_visibility_test_1" );        let postRenderFired = false;                function triggerPostRender() {            if ( postRenderFired ) {                return;            }            postRenderFired = true;            gform.core.triggerPostRenderEvents( 1, 1 );            if ( visibilityTestDiv ) {                visibilityTestDiv.parentNode.removeChild( visibilityTestDiv );            }        }        function debounce( func, wait, immediate ) {            var timeout;            return function() {                var context = this, args = arguments;                var later = function() {                    timeout = null;                    if ( !immediate ) func.apply( context, args );                };                var callNow = immediate && !timeout;                clearTimeout( timeout );                timeout = setTimeout( later, wait );                if ( callNow ) func.apply( context, args );            };        }        const debouncedTriggerPostRender = debounce( function() {            triggerPostRender();        }, 200 );        if ( visibilityTestDiv && visibilityTestDiv.offsetParent === null ) {            const observer = new MutationObserver( ( mutations ) => {                mutations.forEach( ( mutation ) => {                    if ( mutation.type === 'attributes' && visibilityTestDiv.offsetParent !== null ) {                        debouncedTriggerPostRender();                        observer.disconnect();                    }                });            });            observer.observe( document.body, {                attributes: true,                childList: false,                subtree: true,                attributeFilter: [ 'style', 'class' ],            });        } else {            triggerPostRender();        }    } );
+</script>
+            </body>
+</html>
+
+<!-- Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com -->

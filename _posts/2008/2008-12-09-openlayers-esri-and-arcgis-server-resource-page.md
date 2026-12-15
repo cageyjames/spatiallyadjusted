@@ -1,0 +1,11 @@
+---
+layout: post
+title: "OpenLayers, ESRI and ArcGIS Server Resource Page"
+date: 2008-12-09
+tags: ["Thoughts"]
+permalink: "/openlayers-esri-and-arcgis-server-resource-page/"
+---
+
+The [ArcGIS Server REST[ful] API](http://resources.esri.com/help/9.3/arcgisserver/apis/REST/index.html) has been a wonderful addition to the [ESRI developer world](https://developers.arcgis.com/). I’ve seen more people talking and deploying RESTful API applications since it was released than I did with 9.2 (YMMV of course). One thing about it though is there still isn’t a community built around it. Sure the forums are there, but even those are not as dynamic as they should be. The [Server Resource Page](https://web.archive.org/web/20091216141609/http://resources.esri.com:80/arcgisserver/) is very static and developers cannot add comments or suggestions to the code examples or the API reference for others to learn by. I’ll be bringing this up yet once again at the [ESRI Developer Summit](https://www.esri.com/en-us/about/events/devsummit/overview) at what will hopefully be a **JavaScript SIG** (Not at the same time as the .NET SIG please).
+
+That brings me to [OpenLayers](https://openlayers.org/) and ArcGIS Server. The RESTful API gives easy access to ESRI ArcGIS Server services to OpenLayers and other APIs, yet there is no way to collaborate such development on the ESRI community pages. I’d like to see **ESRI adopt OpenLayers** as readily as they have adopted Flex, Google and Microsoft APIs so that ESRI developers can deliver the applications their clients demand. [There is](https://web.archive.org/web/20081229203231/http://mapbutcher.com:80/blog/?p=62) [some really good code](https://web.archive.org/web/20090107091023/http://dev.openlayers.org:80/sandbox/august/openlayers/openlayers-2.6/examples/ags/agsComprehensive-ext.html) [floating around there](http://dev.openlayers.org/sandbox/stvn/arcgis-server/examples/arcgis-server.html) for using ArcGIS Server REST API with OpenLayers, just not where it probably belongs to get ESRI developers started. For now just head on over to the OpenLayers [email list](https://web.archive.org/web/20100819075215/http://openlayers.org:80/mailman/listinfo/users) or [IRC](irc://irc.freenode.net/#openlayers) and get involved.

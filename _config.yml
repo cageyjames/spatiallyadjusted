@@ -1,0 +1,28 @@
+title: Spatially Adjusted
+description: James Fee on GIS, geospatial and data infrastructure.
+url: "https://spatiallyadjusted.com"   # change if the site will live somewhere else
+baseurl: ""
+
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Every post carries its old Blot URL in `permalink:`; this is only the fallback.
+permalink: /:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Pages shown in the site header
+header_pages:
+  - pages/about.md
+  - pages/planetgs.md
+
+exclude:
+  - conversion-warnings.txt
+  - README.md
+  - Gemfile
+  - Gemfile.lock

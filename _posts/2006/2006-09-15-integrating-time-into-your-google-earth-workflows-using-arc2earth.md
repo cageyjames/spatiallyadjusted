@@ -1,0 +1,11 @@
+---
+layout: post
+title: "Integrating Time into your Google Earth Workflows using Arc2Earth"
+date: 2006-09-15
+tags: ["Thoughts"]
+permalink: "/integrating-time-into-your-google-earth-workflows-using-arc2earth/"
+---
+
+[Brian Flood](https://www.spatialdatalogic.com/404) was kind enough to give me a sneak peak at his latest [Arc2Earth](http://www.arc2earth.com/) extension for ArcGIS that takes advantage of Google Earth’s new time-based KML tags. The Arc2Earth implementation of time is pretty slick and you can wait for Brian to post about it as he’s a better showman than I am. (**Update - **[Brian has blogged about the release](https://www.spatialdatalogic.com/404)) Anyway I was able to take some GPS sitings of some threatened and endangered species such as the [Coastal California gnatcatcher](https://web.archive.org/web/20070624110626/http://www.fws.gov:80/endangered/i/b6w.html), [Southwestern Willow Flycatcher](https://web.archive.org/web/20070208142022/http://www.usgs.nau.edu:80/swwf), [Least Bell’s Vireo](https://web.archive.org/web/20070612120451/http://audubon2.org:80/webapp/watchlist/viewSpecies.jsp?id=24) and [Arroyo Southwestern Toad](https://web.archive.org/web/20100910233428/http://www.sweetwater.org/habitat/arroyo_toad.html) data from the coastal areas of San Diego County and animate it right inside Google Earth using the new time controls. We’ve been using ArcReader and Adobe Acrobat in the past because it was the simplest way to get the data to the biologists, but now using Google Earth, the biologists can view the changes in the distribution of species very simply. I took some thinking on how to best organize it for Google Earth, but once I figured that out, it was smooth sailing.
+
+This all brings up something important to ESRI ArcGIS users at 9.2 that I’ve been meaning to post about. Tim Whiteaker over at the University of Texas at Austin has a great walk-though on how to use [netCDF with ArcGIS 9.2](https://web.archive.org/web/20150923211330/http://www.crwr.utexas.edu/gis/gishydro06/SpaceAndTime/NetCDF/Animating%20netCDF%20Data%20in%20ArcMap.htm) including sample data. There are so many ways time animation can add value to your analysis and this fall the tools to accomplish this task are becoming much easier to use.

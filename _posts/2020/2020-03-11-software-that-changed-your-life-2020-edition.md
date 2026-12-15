@@ -1,0 +1,25 @@
+---
+layout: post
+title: "Software That Changed Your Life - 2020 Edition"
+date: 2020-03-11
+tags: ["bbedit", "fme", "perl", "postgis", "Thoughts"]
+permalink: "/software-that-changed-your-life-2020-edition/"
+---
+
+Way back in 2006, I wrote a blog post called [Software that Changed Your Life](https://spatiallyadjusted.com/2006/07/20/software-that-changed-your-life/).
+
+> Well that might be a big title for this post, but I was talking with some folks over the weekend about software you’ve used or software that has really influenced your life. I think many people say Google Earth has changed how they view data, but for me it really wasn’t that impressive since Google Earth is more of a validation of what we’ve done over the years than a life changer
+
+I thought it would be fun to look at how things have changed since then. My job is very different, I can't remember the last time I created a map or changed cartography in a mapping product. I think one can look at that 2006 list as how I got to the point that I lived the rest of my life. So here is the updated list:
+
+1.  [HyperCard](https://en.wikipedia.org/wiki/HyperCard) - I just can't stress enough how much this changed my life. The concept of a database and visualization. The scripting language on the backend, and everything that eventually become the web (buttons, forms, etc) on the front. I'd like to think that I would have learned to program a different way, but teaching myself Hypercard is exactly how I go to where I am today.
+2.  [BBEdit](https://www.barebones.com/products/bbedit/) - to this day I still use BBEdit. I think I purchased my first copy back in about 1994 and I've used it probably every day since then. I'm sure I've used every text editor. Today I use BBEdit, [VS Code](https://code.visualstudio.com) and of course [Nano](https://www.nano-editor.org), yet I find myself in BBEdit more than anything else. I taught myself [Grep](https://www.gnu.org/software/grep/) using BBEdit and probably after a hypertext markup language, Grep has done more for me than just about anything. From JSON to Python, from CSS to GeoJSON, from JavaScript to Perl, I write it all right here.
+3.  [Perl](https://www.perl.org) - I was going to put JavaScript here. I probably should have put JavaScript here. But I have to be honest, the scripting language that got me thinking about scripting was Perl. I rarely use it anymore, other than pulling some script out of a folder and running it one off. I use Python more for my scripting or JavaScript. But from the time I bought the first edition of [Programming Perl](https://www.goodreads.com/book/show/154155.Programming_Perl) I was hooked.
+4.  [PostGIS](http://www.postgis.org) - So another one I thought about. Elastic? MS Access? DBF? SQL Server? I mean what database should be the one that changed my life. It has to be PostGIS. Without it I would probably have put MySQL right here. But no, it's PostGIS. The reason this blog was created was to learn more about PostGIS and how to get that damn thing installed on Windows Server. Some day on my newsletter I'll write about the impact of Simple Features for SQL. From the moment in 2005 when I got PostGIS working until today, I've always had PostGIS running somewhere near me.
+5.  [Safe FME](https://www.safe.com) - Sadly I don't use FME anymore. But let me be crystal clear here. There is no better tool out there to help you manage data. I probably should find myself a copy of it and run it again. At WeoGeo we used it for everything. I've used it while at Architecture firms, Engineering firms, startups and in between. Data is agnostic and using a tool that is helps keep the integrity of data. Before FME I spent so much time trying to keep all the data in one format and in one projection (I was young, let me be), but when I was able to drag a reader on to a workspace, throw up a transformer and then connect that to a writer, I was hooked. FME should be standard issue for any true Geospatial data user.
+
+Some other software that didn't make the list but could have and I didn't mention above? [GDAL/OGR](https://gdal.org/), [Tippecanoe](https://github.com/mapbox/tippecanoe), [ArcGIS](https://www.esri.com/en-us/home), [Excel](https://www.office.com/), [Google Earth](https://www.google.com/earth/) and [Photoshop](https://www.adobe.com/products/photoshop.html). Such a personal list and one I think changes over time. I think the core of what makes me who I am is up there, but it is also up in that 2006 list too. For fun you can look at the [Way Back Machine and see the comments](https://web.archive.org/web/20061117074945/https://spatiallyadjusted.com/2006/07/20/software-that-changed-your-life/#comment-6527) on that blog post. I see Sean Gillies, Morten Nielsen, Brian Timoney, Steve Pousty, Bill Dollins, and others in that list.
+
+Don't forget to subscribe to my newsletter SpatialTau, the first edition goes out tomorrow morning. Every week on Wednesdays moving forward! Sign up below!
+
+[https://www.getrevue.co/profile/jamesmfee](https://www.getrevue.co/profile/jamesmfee)
